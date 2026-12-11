@@ -1,0 +1,93 @@
+name: Release
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      bump:
+        description: "Semver component to increment from the latest tag"
+        type: choice
+        options: [patch, minor, major]
+        default: patch
+
+permissions:
+  contents: write
+
+# Never let two release runs race for the same version number.
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout (full history + tags for versioning)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          fetch-tags: true
+
+      - name: Determine version
+        id: version
+        env:
+          INPUT_BUMP: ${{ inputs.bump || 'patch' }}
+        run: |
+          set -euo pipefail
+
+          # If this commit is already tagged, reuse that tag (re-runs and the
+          # initial back-fill of an existing release attach assets to it).
+          tag="$(git tag --points-at HEAD --list 'v*' | sort -V | tail -n 1)"
+          if [ -z "$tag" ]; then
+            latest="$(git tag --list 'v*' --sort=-v:refname | head -n 1)"
+            latest="${latest:-v0.0.0}"
+            version="${latest#v}"
+
+            IFS=. read -r major minor patch <<< "$version"
+            case "$INPUT_BUMP" in
+              major) major=$((major + 1)); minor=0; patch=0 ;;
+              minor) minor=$((minor + 1)); patch=0 ;;
+              *)     patch=$((patch + 1)) ;;
+            esac
+            tag="v$major.$minor.$patch"
+            echo "Latest tag: $latest -> next tag: $tag"
+          else
+            echo "HEAD is already tagged $tag."
+          fi
+
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+
+      - name: Build downloadable archive
+        env:
+          TAG: ${{ steps.version.outputs.tag }}
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          # git archive ships exactly the tracked library content: audio/, data/,
+          # docs/, scripts/, catalog*.json, llms.txt, README.md, LICENSE.
+          git archive --format=zip -9 \
+            --prefix="islamic-audio-library-${TAG}/" \
+            -o "dist/islamic-audio-library-${TAG}.zip" \
+            HEAD
+          files="$(unzip -l "dist/islamic-audio-library-${TAG}.zip" | tail -n 1 | awk '{print $2}')"
+          echo "Built $(du -h "dist/islamic-audio-library-${TAG}.zip" | cut -f1) archive ($files files)."
+          unzip -l "dist/islamic-audio-library-${TAG}.zip" | awk 'NR>3 {print $4}' | cut -d/ -f2 | sort -u | grep -vE '^(-*|)$'
+
+      - name: Publish release with asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.version.outputs.tag }}
+          ZIP: dist/islamic-audio-library-${{ steps.version.outputs.tag }}.zip
+        run: |
+          set -euo pipefail
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release $TAG already exists — attaching/refreshing the zip asset."
+            gh release upload "$TAG" "$ZIP" --clobber
+          else
+            gh release create "$TAG" "$ZIP" \
+              --target "$GITHUB_SHA" \
+              --title "$TAG — Islamic Audio Library" \
+              --generate-notes \
+              --latest
+          fi
