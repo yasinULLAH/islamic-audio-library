@@ -492,6 +492,45 @@ def find_islamic_audio(query: str, category: str | None = None):
 - **Voice Profile**: `ar-SA-HamedNeural` (Saudi Arabic male studio neural voice, rate `-8%`)
 - **Catalog Files**: `catalog.json` (human-readable), `catalog.min.json` (production), `llms.txt` (LLM/agent discovery)
 
+---
+
+## Regenerating & Adding New Audio Tracks (`scripts/`)
+
+This repository includes the full Python & Node.js generation pipeline so anyone can regenerate tracks, switch voices, or add new authentic Arabic recitations:
+
+```
+scripts/
+├── requirements.txt      # Python dependency (edge-tts)
+├── generate_audio.py     # Async studio male Arabic MP3 generator (ar-SA-HamedNeural)
+└── rebuild_catalog.mjs   # Validates all MP3s on disk and rebuilds catalog.json + catalog.min.json
+```
+
+### Setup
+```bash
+pip install -r scripts/requirements.txt
+```
+
+### Common Commands
+```bash
+# Generate only missing tracks from catalog.json
+python scripts/generate_audio.py
+
+# Regenerate a specific category (e.g., hadith, adhkar, duas, kalimas)
+python scripts/generate_audio.py --category hadith --force
+
+# Generate a single track by id or legacyId
+python scripts/generate_audio.py --id sayyidul_istighfar --force
+
+# Generate a brand-new custom Arabic MP3 clip
+python scripts/generate_audio.py --text "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ" --out audio/tasbih/custom.mp3
+
+# List all available Arabic neural voices
+python scripts/generate_audio.py --list-voices
+
+# Validate every MP3 on disk and refresh catalog.json / catalog.min.json stats
+node scripts/rebuild_catalog.mjs
+```
+
 ## License & Attribution
 
 Released under the **MIT License** (see [LICENSE](LICENSE)) so developers, educators, chatbots, and the general public may freely use, bundle, and share these audio resources as *Sadaqah Jariyah*. Attribution to **Yasin Ullah (Bannu Software Solutions, Pakistan)** and a link back to this repository are warmly appreciated.

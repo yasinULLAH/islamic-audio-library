@@ -35,6 +35,11 @@ Each entry in `catalog.tracks[]` contains:
 - `legacyIds`: cross-reference IDs used in `prophet-birth` and `AnUmmati`
 - `narrator` / `grade` / `virtue` / `repeat`: rich domain metadata for Hadiths & Adhkar
 
+## Reproducible Generation Scripts (`scripts/`)
+- `scripts/generate_audio.py` — Python async generator using `edge-tts` (`ar-SA-HamedNeural`, rate `-8%`) supporting `--catalog`, `--category`, `--id`, `--force`, `--text`/`--out`, and `--list-voices`.
+- `scripts/rebuild_catalog.mjs` — Zero-dependency Node.js validator & metadata refresher for `catalog.json` and `catalog.min.json`.
+- `scripts/requirements.txt` — Python dependencies (`edge-tts>=6.1.0`).
+
 ## How Chatbots & Apps Should Query This Collection
 1. Fetch `catalog.min.json` once and cache it locally or in memory.
 2. Match user queries against `title`, `arabic`, `transliteration`, `translation.en`, `translation.ur`, `category`, or `legacyIds`.
