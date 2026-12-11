@@ -47,4 +47,11 @@ how every new track is produced. The full machine-readable index lives in
 - Hisn al-Muslim text is used as provided, with instructional brackets removed.
 - Popular Salawat that have no direct narration are explicitly labelled
   `Popular Salawat — widely recited, no direct hadith narration`.
+- **Automated audio disclaimer**: All MP3s are generated with automated Python
+  scripts (`edge-tts`), so audio errors or mispronunciations can occur. Please
+  verify tracks carefully and **open a Pull Request** for any fixes.
+- **License**: Released into the Public Domain under **CC0 1.0 Universal**
+  (completely free for all uses and all users, no copyright).
 - See `docs/VERIFICATION.md` before publishing a derived app.
+
+*May Allah ﷻ accept this work on behalf of Yasin Ullah with 'afiyah. Ameen.*

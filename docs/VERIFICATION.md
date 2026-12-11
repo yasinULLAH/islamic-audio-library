@@ -28,20 +28,20 @@ publication:
 
 ## Audio-specific checks
 
+- **All audio is generated automatically by Python scripts (`edge-tts`)**, so errors, mispronunciations, mis-audio, or unexpected pauses can happen. Always watch out for errors and spot-check before publishing.
 - Listen to at least one track per category and every long surah (Al-Kahf,
   Yasin, Ar-Rahman, Al-Waqi'ah, Al-Mulk) for pronunciation and pauses.
 - The TTS engine reads Arabic without tajweed rules. Do not market these files
   as a substitute for a qualified qari for Quran memorisation.
 - The generator strips Quranic annotation marks before synthesis. Re-check
   any track whose text contains unusual Uthmani symbols.
+- If you find any broken, mispronounced, or incorrect audio or text, **please open a Pull Request** with the fix so everyone benefits.
 
-## Licensing note
+## License & Public Domain Note
 
-The audio is generated with Microsoft Edge's neural TTS service via the
-`edge-tts` package. The repository code is MIT, but **redistribution of the
-generated voice output may be subject to Microsoft's service terms**. If you
-need an unambiguous commercial licence, regenerate with a licensed voice or
-record a human reciter.
+This repository is released into the **Public Domain under CC0 1.0 Universal** (see [`LICENSE`](../LICENSE)) — completely free for all kinds of uses for all users, with **no copyright, no restrictions, and no attribution required**. Note that the MP3 files were generated using Microsoft Edge's neural TTS service via `edge-tts`; if you want recordings by a human reciter or another TTS engine, you can regenerate them anytime using `scripts/generate_audio.py`.
+
+*May Allah ﷻ accept this work on behalf of Yasin Ullah with 'afiyah. Ameen.*
 
 ## Regeneration commands
 

@@ -8,8 +8,9 @@
 - **Machine-Readable Catalog (Full)**: https://raw.githubusercontent.com/yasinULLAH/islamic-audio-library/main/catalog.json
 - **Machine-Readable Catalog (Minified)**: https://raw.githubusercontent.com/yasinULLAH/islamic-audio-library/main/catalog.min.json
 - **JSON Schema**: https://raw.githubusercontent.com/yasinULLAH/islamic-audio-library/main/catalog.schema.json
-- **License**: MIT (free for personal, educational, commercial, and AI/chatbot use with attribution)
-- **Author**: Yasin Ullah (Bannu Software Solutions, Pakistan)
+- **License**: CC0-1.0 Public Domain (100% free for all personal, educational, commercial, and AI/chatbot uses for all users — no copyright, no restrictions, no attribution required)
+- **Automated Audio Notice**: All MP3s are generated via automated Python scripts (`edge-tts`), so occasional audio/pronunciation errors can occur; please verify tracks and submit a Pull Request for any fixes.
+- **Author**: Yasin Ullah (Bannu Software Solutions, Pakistan) — *May Allah ﷻ accept this work on his behalf with 'afiyah. Ameen.*
 
 ## Categories & Track Counts
 - `audio/quran-short/` — **47 tracks** — Short Quran & Juz Amma
