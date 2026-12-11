@@ -1,0 +1,118 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": [
+    {
+      "number": 3015,
+      "text": "رَبِّ هَبْ لِى حُكْمًۭا وَأَلْحِقْنِى بِٱلصَّٰلِحِينَ",
+      "edition": {
+        "identifier": "quran-uthmani",
+        "language": "ar",
+        "name": "القرآن الكريم برسم العثماني (uthmani)",
+        "englishName": "Uthmani",
+        "format": "text",
+        "type": "quran",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 26,
+        "name": "سُورَةُ الشُّعَرَاءِ",
+        "englishName": "Ash-Shu'araa",
+        "englishNameTranslation": "The Poets",
+        "numberOfAyahs": 227,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 83,
+      "juz": 19,
+      "manzil": 5,
+      "page": 370,
+      "ruku": 320,
+      "hizbQuarter": 148,
+      "sajda": false
+    },
+    {
+      "number": 3015,
+      "text": "[And he said], \"My Lord, grant me authority and join me with the righteous.",
+      "edition": {
+        "identifier": "en.sahih",
+        "language": "en",
+        "name": "Saheeh International",
+        "englishName": "Saheeh International",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 26,
+        "name": "سُورَةُ الشُّعَرَاءِ",
+        "englishName": "Ash-Shu'araa",
+        "englishNameTranslation": "The Poets",
+        "numberOfAyahs": 227,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 83,
+      "juz": 19,
+      "manzil": 5,
+      "page": 370,
+      "ruku": 320,
+      "hizbQuarter": 148,
+      "sajda": false
+    },
+    {
+      "number": 3015,
+      "text": "اے پروردگار مجھے علم ودانش عطا فرما اور نیکوکاروں میں شامل کر",
+      "edition": {
+        "identifier": "ur.jalandhry",
+        "language": "ur",
+        "name": "جالندہری",
+        "englishName": "Fateh Muhammad Jalandhry",
+        "format": "text",
+        "type": "translation",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 26,
+        "name": "سُورَةُ الشُّعَرَاءِ",
+        "englishName": "Ash-Shu'araa",
+        "englishNameTranslation": "The Poets",
+        "numberOfAyahs": 227,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 83,
+      "juz": 19,
+      "manzil": 5,
+      "page": 370,
+      "ruku": 320,
+      "hizbQuarter": 148,
+      "sajda": false
+    },
+    {
+      "number": 3015,
+      "text": "(Ibrahim berdoa): \"Ya Tuhanku, berikanlah kepadaku hikmah dan masukkanlah aku ke dalam golongan orang-orang yang saleh,",
+      "edition": {
+        "identifier": "id.indonesian",
+        "language": "id",
+        "name": "Bahasa Indonesia",
+        "englishName": "Unknown",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 26,
+        "name": "سُورَةُ الشُّعَرَاءِ",
+        "englishName": "Ash-Shu'araa",
+        "englishNameTranslation": "The Poets",
+        "numberOfAyahs": 227,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 83,
+      "juz": 19,
+      "manzil": 5,
+      "page": 370,
+      "ruku": 320,
+      "hizbQuarter": 148,
+      "sajda": false
+    }
+  ]
+}

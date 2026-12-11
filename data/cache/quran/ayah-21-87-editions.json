@@ -1,0 +1,118 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": [
+    {
+      "number": 2570,
+      "text": "وَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَٰضِبًۭا فَظَنَّ أَن لَّن نَّقْدِرَ عَلَيْهِ فَنَادَىٰ فِى ٱلظُّلُمَٰتِ أَن لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبْحَٰنَكَ إِنِّى كُنتُ مِنَ ٱلظَّٰلِمِينَ",
+      "edition": {
+        "identifier": "quran-uthmani",
+        "language": "ar",
+        "name": "القرآن الكريم برسم العثماني (uthmani)",
+        "englishName": "Uthmani",
+        "format": "text",
+        "type": "quran",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 21,
+        "name": "سُورَةُ الأَنبِيَاءِ",
+        "englishName": "Al-Anbiyaa",
+        "englishNameTranslation": "The Prophets",
+        "numberOfAyahs": 112,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 87,
+      "juz": 17,
+      "manzil": 4,
+      "page": 329,
+      "ruku": 283,
+      "hizbQuarter": 132,
+      "sajda": false
+    },
+    {
+      "number": 2570,
+      "text": "And [mention] the man of the fish, when he went off in anger and thought that We would not decree [anything] upon him. And he called out within the darknesses, \"There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.\"",
+      "edition": {
+        "identifier": "en.sahih",
+        "language": "en",
+        "name": "Saheeh International",
+        "englishName": "Saheeh International",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 21,
+        "name": "سُورَةُ الأَنبِيَاءِ",
+        "englishName": "Al-Anbiyaa",
+        "englishNameTranslation": "The Prophets",
+        "numberOfAyahs": 112,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 87,
+      "juz": 17,
+      "manzil": 4,
+      "page": 329,
+      "ruku": 283,
+      "hizbQuarter": 132,
+      "sajda": false
+    },
+    {
+      "number": 2570,
+      "text": "اور ذوالنون (کو یاد کرو) جب وہ (اپنی قوم سے ناراض ہو کر) غصے کی حالت میں چل دیئے اور خیال کیا کہ ہم ان پر قابو نہیں پاسکیں گے۔ آخر اندھیرے میں (خدا کو) پکارنے لگے کہ تیرے سوا کوئی معبود نہیں۔ تو پاک ہے (اور) بےشک میں قصوروار ہوں",
+      "edition": {
+        "identifier": "ur.jalandhry",
+        "language": "ur",
+        "name": "جالندہری",
+        "englishName": "Fateh Muhammad Jalandhry",
+        "format": "text",
+        "type": "translation",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 21,
+        "name": "سُورَةُ الأَنبِيَاءِ",
+        "englishName": "Al-Anbiyaa",
+        "englishNameTranslation": "The Prophets",
+        "numberOfAyahs": 112,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 87,
+      "juz": 17,
+      "manzil": 4,
+      "page": 329,
+      "ruku": 283,
+      "hizbQuarter": 132,
+      "sajda": false
+    },
+    {
+      "number": 2570,
+      "text": "Dan (ingatlah kisah) Dzun Nun (Yunus), ketika ia pergi dalam keadaan marah, lalu ia menyangka bahwa Kami tidak akan mempersempitnya (menyulitkannya), maka ia menyeru dalam keadaan yang sangat gelap: \"Bahwa tidak ada Tuhan selain Engkau. Maha Suci Engkau, sesungguhnya aku adalah termasuk orang-orang yang zalim\".",
+      "edition": {
+        "identifier": "id.indonesian",
+        "language": "id",
+        "name": "Bahasa Indonesia",
+        "englishName": "Unknown",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 21,
+        "name": "سُورَةُ الأَنبِيَاءِ",
+        "englishName": "Al-Anbiyaa",
+        "englishNameTranslation": "The Prophets",
+        "numberOfAyahs": 112,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 87,
+      "juz": 17,
+      "manzil": 4,
+      "page": 329,
+      "ruku": 283,
+      "hizbQuarter": 132,
+      "sajda": false
+    }
+  ]
+}

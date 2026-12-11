@@ -1,0 +1,118 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": [
+    {
+      "number": 9,
+      "text": "ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًۭى لِّلْمُتَّقِينَ",
+      "edition": {
+        "identifier": "quran-uthmani",
+        "language": "ar",
+        "name": "القرآن الكريم برسم العثماني (uthmani)",
+        "englishName": "Uthmani",
+        "format": "text",
+        "type": "quran",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 2,
+        "name": "سُورَةُ البَقَرَةِ",
+        "englishName": "Al-Baqara",
+        "englishNameTranslation": "The Cow",
+        "numberOfAyahs": 286,
+        "revelationType": "Medinan"
+      },
+      "numberInSurah": 2,
+      "juz": 1,
+      "manzil": 1,
+      "page": 2,
+      "ruku": 2,
+      "hizbQuarter": 1,
+      "sajda": false
+    },
+    {
+      "number": 9,
+      "text": "This is the Book about which there is no doubt, a guidance for those conscious of Allah -",
+      "edition": {
+        "identifier": "en.sahih",
+        "language": "en",
+        "name": "Saheeh International",
+        "englishName": "Saheeh International",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 2,
+        "name": "سُورَةُ البَقَرَةِ",
+        "englishName": "Al-Baqara",
+        "englishNameTranslation": "The Cow",
+        "numberOfAyahs": 286,
+        "revelationType": "Medinan"
+      },
+      "numberInSurah": 2,
+      "juz": 1,
+      "manzil": 1,
+      "page": 2,
+      "ruku": 2,
+      "hizbQuarter": 1,
+      "sajda": false
+    },
+    {
+      "number": 9,
+      "text": "یہ کتاب (قرآن مجید) اس میں کچھ شک نہیں (کہ کلامِ خدا ہے۔ خدا سے) ڈرنے والوں کی رہنما ہے",
+      "edition": {
+        "identifier": "ur.jalandhry",
+        "language": "ur",
+        "name": "جالندہری",
+        "englishName": "Fateh Muhammad Jalandhry",
+        "format": "text",
+        "type": "translation",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 2,
+        "name": "سُورَةُ البَقَرَةِ",
+        "englishName": "Al-Baqara",
+        "englishNameTranslation": "The Cow",
+        "numberOfAyahs": 286,
+        "revelationType": "Medinan"
+      },
+      "numberInSurah": 2,
+      "juz": 1,
+      "manzil": 1,
+      "page": 2,
+      "ruku": 2,
+      "hizbQuarter": 1,
+      "sajda": false
+    },
+    {
+      "number": 9,
+      "text": "Kitab (Al Quran) ini tidak ada keraguan padanya; petunjuk bagi mereka yang bertakwa,",
+      "edition": {
+        "identifier": "id.indonesian",
+        "language": "id",
+        "name": "Bahasa Indonesia",
+        "englishName": "Unknown",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 2,
+        "name": "سُورَةُ البَقَرَةِ",
+        "englishName": "Al-Baqara",
+        "englishNameTranslation": "The Cow",
+        "numberOfAyahs": 286,
+        "revelationType": "Medinan"
+      },
+      "numberInSurah": 2,
+      "juz": 1,
+      "manzil": 1,
+      "page": 2,
+      "ruku": 2,
+      "hizbQuarter": 1,
+      "sajda": false
+    }
+  ]
+}

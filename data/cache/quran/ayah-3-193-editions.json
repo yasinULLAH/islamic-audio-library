@@ -1,0 +1,118 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": [
+    {
+      "number": 486,
+      "text": "رَّبَّنَآ إِنَّنَا سَمِعْنَا مُنَادِيًۭا يُنَادِى لِلْإِيمَٰنِ أَنْ ءَامِنُوا۟ بِرَبِّكُمْ فَـَٔامَنَّا ۚ رَبَّنَا فَٱغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَيِّـَٔاتِنَا وَتَوَفَّنَا مَعَ ٱلْأَبْرَارِ",
+      "edition": {
+        "identifier": "quran-uthmani",
+        "language": "ar",
+        "name": "القرآن الكريم برسم العثماني (uthmani)",
+        "englishName": "Uthmani",
+        "format": "text",
+        "type": "quran",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 3,
+        "name": "سُورَةُ آلِ عِمۡرَانَ",
+        "englishName": "Aal-i-Imraan",
+        "englishNameTranslation": "The Family of Imraan",
+        "numberOfAyahs": 200,
+        "revelationType": "Medinan"
+      },
+      "numberInSurah": 193,
+      "juz": 4,
+      "manzil": 1,
+      "page": 75,
+      "ruku": 61,
+      "hizbQuarter": 30,
+      "sajda": false
+    },
+    {
+      "number": 486,
+      "text": "Our Lord, indeed we have heard a caller calling to faith, [saying], 'Believe in your Lord,' and we have believed. Our Lord, so forgive us our sins and remove from us our misdeeds and cause us to die with the righteous.",
+      "edition": {
+        "identifier": "en.sahih",
+        "language": "en",
+        "name": "Saheeh International",
+        "englishName": "Saheeh International",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 3,
+        "name": "سُورَةُ آلِ عِمۡرَانَ",
+        "englishName": "Aal-i-Imraan",
+        "englishNameTranslation": "The Family of Imraan",
+        "numberOfAyahs": 200,
+        "revelationType": "Medinan"
+      },
+      "numberInSurah": 193,
+      "juz": 4,
+      "manzil": 1,
+      "page": 75,
+      "ruku": 61,
+      "hizbQuarter": 30,
+      "sajda": false
+    },
+    {
+      "number": 486,
+      "text": "اے پروردگارہم نے ایک ندا کرنے والے کو سنا کہ ایمان کے لیے پکار رہا تھا (یعنی) اپنے پروردگار پر ایمان لاؤ تو ہم ایمان لے آئے اے پروردگار ہمارے گناہ معاف فرما اور ہماری برائیوں کو ہم سے محو کر اور ہم کو دنیا سے نیک بندوں کے ساتھ اٹھا",
+      "edition": {
+        "identifier": "ur.jalandhry",
+        "language": "ur",
+        "name": "جالندہری",
+        "englishName": "Fateh Muhammad Jalandhry",
+        "format": "text",
+        "type": "translation",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 3,
+        "name": "سُورَةُ آلِ عِمۡرَانَ",
+        "englishName": "Aal-i-Imraan",
+        "englishNameTranslation": "The Family of Imraan",
+        "numberOfAyahs": 200,
+        "revelationType": "Medinan"
+      },
+      "numberInSurah": 193,
+      "juz": 4,
+      "manzil": 1,
+      "page": 75,
+      "ruku": 61,
+      "hizbQuarter": 30,
+      "sajda": false
+    },
+    {
+      "number": 486,
+      "text": "Ya Tuhan kami, sesungguhnya kami mendengar (seruan) yang menyeru kepada iman, (yaitu): \"Berimanlah kamu kepada Tuhanmu\", maka kamipun beriman. Ya Tuhan kami, ampunilah bagi kami dosa-dosa kami dan hapuskanlah dari kami kesalahan-kesalahan kami, dan wafatkanlah kami beserta orang-orang yang banyak berbakti.",
+      "edition": {
+        "identifier": "id.indonesian",
+        "language": "id",
+        "name": "Bahasa Indonesia",
+        "englishName": "Unknown",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 3,
+        "name": "سُورَةُ آلِ عِمۡرَانَ",
+        "englishName": "Aal-i-Imraan",
+        "englishNameTranslation": "The Family of Imraan",
+        "numberOfAyahs": 200,
+        "revelationType": "Medinan"
+      },
+      "numberInSurah": 193,
+      "juz": 4,
+      "manzil": 1,
+      "page": 75,
+      "ruku": 61,
+      "hizbQuarter": 30,
+      "sajda": false
+    }
+  ]
+}

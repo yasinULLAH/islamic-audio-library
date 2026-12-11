@@ -1,0 +1,118 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": [
+    {
+      "number": 1790,
+      "text": "رَبِّ ٱجْعَلْنِى مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِى ۚ رَبَّنَا وَتَقَبَّلْ دُعَآءِ",
+      "edition": {
+        "identifier": "quran-uthmani",
+        "language": "ar",
+        "name": "القرآن الكريم برسم العثماني (uthmani)",
+        "englishName": "Uthmani",
+        "format": "text",
+        "type": "quran",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 14,
+        "name": "سُورَةُ إِبۡرَاهِيمَ",
+        "englishName": "Ibrahim",
+        "englishNameTranslation": "Abraham",
+        "numberOfAyahs": 52,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 40,
+      "juz": 13,
+      "manzil": 3,
+      "page": 260,
+      "ruku": 216,
+      "hizbQuarter": 104,
+      "sajda": false
+    },
+    {
+      "number": 1790,
+      "text": "My Lord, make me an establisher of prayer, and [many] from my descendants. Our Lord, and accept my supplication.",
+      "edition": {
+        "identifier": "en.sahih",
+        "language": "en",
+        "name": "Saheeh International",
+        "englishName": "Saheeh International",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 14,
+        "name": "سُورَةُ إِبۡرَاهِيمَ",
+        "englishName": "Ibrahim",
+        "englishNameTranslation": "Abraham",
+        "numberOfAyahs": 52,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 40,
+      "juz": 13,
+      "manzil": 3,
+      "page": 260,
+      "ruku": 216,
+      "hizbQuarter": 104,
+      "sajda": false
+    },
+    {
+      "number": 1790,
+      "text": "اے پروردگار مجھ کو (ایسی توفیق عنایت) کر کہ نماز پڑھتا رہوں اور میری اولاد کو بھی (یہ توفیق بخش) اے پروردگار میری دعا قبول فرما",
+      "edition": {
+        "identifier": "ur.jalandhry",
+        "language": "ur",
+        "name": "جالندہری",
+        "englishName": "Fateh Muhammad Jalandhry",
+        "format": "text",
+        "type": "translation",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 14,
+        "name": "سُورَةُ إِبۡرَاهِيمَ",
+        "englishName": "Ibrahim",
+        "englishNameTranslation": "Abraham",
+        "numberOfAyahs": 52,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 40,
+      "juz": 13,
+      "manzil": 3,
+      "page": 260,
+      "ruku": 216,
+      "hizbQuarter": 104,
+      "sajda": false
+    },
+    {
+      "number": 1790,
+      "text": "Ya Tuhanku, jadikanlah aku dan anak cucuku orang-orang yang tetap mendirikan shalat, ya Tuhan kami, perkenankanlah doaku.",
+      "edition": {
+        "identifier": "id.indonesian",
+        "language": "id",
+        "name": "Bahasa Indonesia",
+        "englishName": "Unknown",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 14,
+        "name": "سُورَةُ إِبۡرَاهِيمَ",
+        "englishName": "Ibrahim",
+        "englishNameTranslation": "Abraham",
+        "numberOfAyahs": 52,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 40,
+      "juz": 13,
+      "manzil": 3,
+      "page": 260,
+      "ruku": 216,
+      "hizbQuarter": 104,
+      "sajda": false
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": [
+    {
+      "number": 309,
+      "text": "ٱلَّذِينَ يَقُولُونَ رَبَّنَآ إِنَّنَآ ءَامَنَّا فَٱغْفِرْ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ ٱلنَّارِ",
+      "edition": {
+        "identifier": "quran-uthmani",
+        "language": "ar",
+        "name": "القرآن الكريم برسم العثماني (uthmani)",
+        "englishName": "Uthmani",
+        "format": "text",
+        "type": "quran",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 3,
+        "name": "سُورَةُ آلِ عِمۡرَانَ",
+        "englishName": "Aal-i-Imraan",
+        "englishNameTranslation": "The Family of Imraan",
+        "numberOfAyahs": 200,
+        "revelationType": "Medinan"
+      },
+      "numberInSurah": 16,
+      "juz": 3,
+      "manzil": 1,
+      "page": 52,
+      "ruku": 43,
+      "hizbQuarter": 21,
+      "sajda": false
+    },
+    {
+      "number": 309,
+      "text": "Those who say, \"Our Lord, indeed we have believed, so forgive us our sins and protect us from the punishment of the Fire,\"",
+      "edition": {
+        "identifier": "en.sahih",
+        "language": "en",
+        "name": "Saheeh International",
+        "englishName": "Saheeh International",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 3,
+        "name": "سُورَةُ آلِ عِمۡرَانَ",
+        "englishName": "Aal-i-Imraan",
+        "englishNameTranslation": "The Family of Imraan",
+        "numberOfAyahs": 200,
+        "revelationType": "Medinan"
+      },
+      "numberInSurah": 16,
+      "juz": 3,
+      "manzil": 1,
+      "page": 52,
+      "ruku": 43,
+      "hizbQuarter": 21,
+      "sajda": false
+    },
+    {
+      "number": 309,
+      "text": "جو خدا سے التجا کرتے ہیں کہ اے پروردگار ہم ایمان لے آئے سو ہم کو ہمارے گناہ معاف فرما اور دوزخ کے عذاب سے محفوظ رکھ",
+      "edition": {
+        "identifier": "ur.jalandhry",
+        "language": "ur",
+        "name": "جالندہری",
+        "englishName": "Fateh Muhammad Jalandhry",
+        "format": "text",
+        "type": "translation",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 3,
+        "name": "سُورَةُ آلِ عِمۡرَانَ",
+        "englishName": "Aal-i-Imraan",
+        "englishNameTranslation": "The Family of Imraan",
+        "numberOfAyahs": 200,
+        "revelationType": "Medinan"
+      },
+      "numberInSurah": 16,
+      "juz": 3,
+      "manzil": 1,
+      "page": 52,
+      "ruku": 43,
+      "hizbQuarter": 21,
+      "sajda": false
+    },
+    {
+      "number": 309,
+      "text": "(Yaitu) orang-orang yang berdoa: Ya Tuhan kami, sesungguhnya kami telah beriman, maka ampunilah segala dosa kami dan peliharalah kami dari siksa neraka,\"",
+      "edition": {
+        "identifier": "id.indonesian",
+        "language": "id",
+        "name": "Bahasa Indonesia",
+        "englishName": "Unknown",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 3,
+        "name": "سُورَةُ آلِ عِمۡرَانَ",
+        "englishName": "Aal-i-Imraan",
+        "englishNameTranslation": "The Family of Imraan",
+        "numberOfAyahs": 200,
+        "revelationType": "Medinan"
+      },
+      "numberInSurah": 16,
+      "juz": 3,
+      "manzil": 1,
+      "page": 52,
+      "ruku": 43,
+      "hizbQuarter": 21,
+      "sajda": false
+    }
+  ]
+}

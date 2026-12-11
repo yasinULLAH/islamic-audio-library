@@ -1,0 +1,118 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": [
+    {
+      "number": 1449,
+      "text": "فَقَالُوا۟ عَلَى ٱللَّهِ تَوَكَّلْنَا رَبَّنَا لَا تَجْعَلْنَا فِتْنَةًۭ لِّلْقَوْمِ ٱلظَّٰلِمِينَ",
+      "edition": {
+        "identifier": "quran-uthmani",
+        "language": "ar",
+        "name": "القرآن الكريم برسم العثماني (uthmani)",
+        "englishName": "Uthmani",
+        "format": "text",
+        "type": "quran",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 10,
+        "name": "سُورَةُ يُونُسَ",
+        "englishName": "Yunus",
+        "englishNameTranslation": "Jonas",
+        "numberOfAyahs": 109,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 85,
+      "juz": 11,
+      "manzil": 3,
+      "page": 218,
+      "ruku": 180,
+      "hizbQuarter": 87,
+      "sajda": false
+    },
+    {
+      "number": 1449,
+      "text": "So they said, \"Upon Allah do we rely. Our Lord, make us not [objects of] trial for the wrongdoing people",
+      "edition": {
+        "identifier": "en.sahih",
+        "language": "en",
+        "name": "Saheeh International",
+        "englishName": "Saheeh International",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 10,
+        "name": "سُورَةُ يُونُسَ",
+        "englishName": "Yunus",
+        "englishNameTranslation": "Jonas",
+        "numberOfAyahs": 109,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 85,
+      "juz": 11,
+      "manzil": 3,
+      "page": 218,
+      "ruku": 180,
+      "hizbQuarter": 87,
+      "sajda": false
+    },
+    {
+      "number": 1449,
+      "text": "تو وہ بولے کہ ہم خدا ہی پر بھروسہ رکھتے ہیں۔ اے ہمارے پروردگار ہم کو ظالم لوگوں کے ہاتھ سے آزمائش میں نہ ڈال",
+      "edition": {
+        "identifier": "ur.jalandhry",
+        "language": "ur",
+        "name": "جالندہری",
+        "englishName": "Fateh Muhammad Jalandhry",
+        "format": "text",
+        "type": "translation",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 10,
+        "name": "سُورَةُ يُونُسَ",
+        "englishName": "Yunus",
+        "englishNameTranslation": "Jonas",
+        "numberOfAyahs": 109,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 85,
+      "juz": 11,
+      "manzil": 3,
+      "page": 218,
+      "ruku": 180,
+      "hizbQuarter": 87,
+      "sajda": false
+    },
+    {
+      "number": 1449,
+      "text": "Lalu mereka berkata: \"Kepada Allahlah kami bertawakkal! Ya Tuhan kami; janganlah Engkau jadikan kami sasaran fitnah bagi kaum yang'zalim,",
+      "edition": {
+        "identifier": "id.indonesian",
+        "language": "id",
+        "name": "Bahasa Indonesia",
+        "englishName": "Unknown",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 10,
+        "name": "سُورَةُ يُونُسَ",
+        "englishName": "Yunus",
+        "englishNameTranslation": "Jonas",
+        "numberOfAyahs": 109,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 85,
+      "juz": 11,
+      "manzil": 3,
+      "page": 218,
+      "ruku": 180,
+      "hizbQuarter": 87,
+      "sajda": false
+    }
+  ]
+}

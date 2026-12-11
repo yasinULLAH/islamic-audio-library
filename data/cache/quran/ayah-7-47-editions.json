@@ -1,0 +1,118 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": [
+    {
+      "number": 1001,
+      "text": "۞ وَإِذَا صُرِفَتْ أَبْصَٰرُهُمْ تِلْقَآءَ أَصْحَٰبِ ٱلنَّارِ قَالُوا۟ رَبَّنَا لَا تَجْعَلْنَا مَعَ ٱلْقَوْمِ ٱلظَّٰلِمِينَ",
+      "edition": {
+        "identifier": "quran-uthmani",
+        "language": "ar",
+        "name": "القرآن الكريم برسم العثماني (uthmani)",
+        "englishName": "Uthmani",
+        "format": "text",
+        "type": "quran",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 7,
+        "name": "سُورَةُ الأَعۡرَافِ",
+        "englishName": "Al-A'raaf",
+        "englishNameTranslation": "The Heights",
+        "numberOfAyahs": 206,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 47,
+      "juz": 8,
+      "manzil": 2,
+      "page": 156,
+      "ruku": 126,
+      "hizbQuarter": 63,
+      "sajda": false
+    },
+    {
+      "number": 1001,
+      "text": "And when their eyes are turned toward the companions of the Fire, they say, \"Our Lord, do not place us with the wrongdoing people.\"",
+      "edition": {
+        "identifier": "en.sahih",
+        "language": "en",
+        "name": "Saheeh International",
+        "englishName": "Saheeh International",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 7,
+        "name": "سُورَةُ الأَعۡرَافِ",
+        "englishName": "Al-A'raaf",
+        "englishNameTranslation": "The Heights",
+        "numberOfAyahs": 206,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 47,
+      "juz": 8,
+      "manzil": 2,
+      "page": 156,
+      "ruku": 126,
+      "hizbQuarter": 63,
+      "sajda": false
+    },
+    {
+      "number": 1001,
+      "text": "اور جب ان کی نگاہیں پلٹ کر اہل دوزخ کی طرف جائیں گی تو عرض کریں گے کہ اے ہمارے پروردگار ہم کو ظالم لوگوں کے ساتھ شامل نہ کیجیو",
+      "edition": {
+        "identifier": "ur.jalandhry",
+        "language": "ur",
+        "name": "جالندہری",
+        "englishName": "Fateh Muhammad Jalandhry",
+        "format": "text",
+        "type": "translation",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 7,
+        "name": "سُورَةُ الأَعۡرَافِ",
+        "englishName": "Al-A'raaf",
+        "englishNameTranslation": "The Heights",
+        "numberOfAyahs": 206,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 47,
+      "juz": 8,
+      "manzil": 2,
+      "page": 156,
+      "ruku": 126,
+      "hizbQuarter": 63,
+      "sajda": false
+    },
+    {
+      "number": 1001,
+      "text": "Dan apabila pandangan mereka dialihkan ke arah penghuni neraka, mereka berkata: \"Ya Tuhan kami, janganlah Engkau tempatkan kami bersama-sama orang-orang yang zalim itu\".",
+      "edition": {
+        "identifier": "id.indonesian",
+        "language": "id",
+        "name": "Bahasa Indonesia",
+        "englishName": "Unknown",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 7,
+        "name": "سُورَةُ الأَعۡرَافِ",
+        "englishName": "Al-A'raaf",
+        "englishNameTranslation": "The Heights",
+        "numberOfAyahs": 206,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 47,
+      "juz": 8,
+      "manzil": 2,
+      "page": 156,
+      "ruku": 126,
+      "hizbQuarter": 63,
+      "sajda": false
+    }
+  ]
+}

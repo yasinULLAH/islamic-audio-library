@@ -2,6 +2,7 @@ import argparse
 import asyncio
 import json
 import os
+import random
 import re
 import sys
 import edge_tts
@@ -40,7 +41,7 @@ async def generate_one(sem, text: str, out_path: str, voice: str, rate: str, lab
                 if attempt == retries - 1:
                     print(f"FAILED [{label}]: {exc}", flush=True)
                     return False
-                await asyncio.sleep(1.5 * (attempt + 1))
+                await asyncio.sleep(1.0 * (attempt + 1) + random.random())
         return False
 
 
@@ -59,7 +60,10 @@ async def run_catalog(args):
         out_path = os.path.join(ROOT_DIR, tr['file'])
         if not args.force and os.path.exists(out_path) and os.path.getsize(out_path) > 300:
             continue
-        jobs.append((tr['id'], tr['arabic'], out_path))
+        text = tr.get('tts') or tr.get('arabic') or ''
+        if not str(text).strip():
+            continue
+        jobs.append((tr['id'], text, out_path, tr.get('rate') or args.rate))
 
     if not jobs:
         print('All matching audio files already exist. Use --force to regenerate.')
@@ -68,10 +72,10 @@ async def run_catalog(args):
     print(f'Generating {len(jobs)} tracks with voice={args.voice} rate={args.rate}...')
     sem = asyncio.Semaphore(max(1, args.concurrency))
     ok = 0
-    batch_size = 32
+    batch_size = max(1, args.batch_size)
     for i in range(0, len(jobs), batch_size):
         batch = jobs[i:i + batch_size]
-        results = await asyncio.gather(*(generate_one(sem, txt, out, args.voice, args.rate, tid) for tid, txt, out in batch))
+        results = await asyncio.gather(*(generate_one(sem, txt, out, args.voice, rate, tid) for tid, txt, out, rate in batch))
         ok += sum(1 for r in results if r)
         print(f'Progress: {min(i + batch_size, len(jobs))}/{len(jobs)} (ok={ok})', flush=True)
 
@@ -84,7 +88,8 @@ def parse_args():
     p.add_argument('--catalog', default=CATALOG_PATH, help='Path to catalog.json')
     p.add_argument('--voice', default=DEFAULT_VOICE, help='Edge neural voice (default: ar-SA-HamedNeural)')
     p.add_argument('--rate', default=DEFAULT_RATE, help='Speaking rate adjustment (default: -8%%)')
-    p.add_argument('--concurrency', type=int, default=6, help='Max concurrent requests (default: 6)')
+    p.add_argument('--concurrency', type=int, default=32, help='Max concurrent requests (default: 32)')
+    p.add_argument('--batch-size', type=int, default=96, help='Progress batch size (default: 96)')
     p.add_argument('--category', default=None, help='Generate only a specific category (e.g. hadith, adhkar, duas)')
     p.add_argument('--id', default=None, help='Generate only a specific track id or legacyId')
     p.add_argument('--force', action='store_true', help='Overwrite existing MP3 files')

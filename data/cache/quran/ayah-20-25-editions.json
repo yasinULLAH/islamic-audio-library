@@ -1,0 +1,118 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": [
+    {
+      "number": 2373,
+      "text": "قَالَ رَبِّ ٱشْرَحْ لِى صَدْرِى",
+      "edition": {
+        "identifier": "quran-uthmani",
+        "language": "ar",
+        "name": "القرآن الكريم برسم العثماني (uthmani)",
+        "englishName": "Uthmani",
+        "format": "text",
+        "type": "quran",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 20,
+        "name": "سُورَةُ طه",
+        "englishName": "Taa-Haa",
+        "englishNameTranslation": "Taa-Haa",
+        "numberOfAyahs": 135,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 25,
+      "juz": 16,
+      "manzil": 4,
+      "page": 313,
+      "ruku": 271,
+      "hizbQuarter": 125,
+      "sajda": false
+    },
+    {
+      "number": 2373,
+      "text": "[Moses] said, \"My Lord, expand for me my breast [with assurance]",
+      "edition": {
+        "identifier": "en.sahih",
+        "language": "en",
+        "name": "Saheeh International",
+        "englishName": "Saheeh International",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 20,
+        "name": "سُورَةُ طه",
+        "englishName": "Taa-Haa",
+        "englishNameTranslation": "Taa-Haa",
+        "numberOfAyahs": 135,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 25,
+      "juz": 16,
+      "manzil": 4,
+      "page": 313,
+      "ruku": 271,
+      "hizbQuarter": 125,
+      "sajda": false
+    },
+    {
+      "number": 2373,
+      "text": "کہا میرے پروردگار (اس کام کے لئے) میرا سینہ کھول دے",
+      "edition": {
+        "identifier": "ur.jalandhry",
+        "language": "ur",
+        "name": "جالندہری",
+        "englishName": "Fateh Muhammad Jalandhry",
+        "format": "text",
+        "type": "translation",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 20,
+        "name": "سُورَةُ طه",
+        "englishName": "Taa-Haa",
+        "englishNameTranslation": "Taa-Haa",
+        "numberOfAyahs": 135,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 25,
+      "juz": 16,
+      "manzil": 4,
+      "page": 313,
+      "ruku": 271,
+      "hizbQuarter": 125,
+      "sajda": false
+    },
+    {
+      "number": 2373,
+      "text": "Berkata Musa: \"Ya Tuhanku, lapangkanlah untukku dadaku,",
+      "edition": {
+        "identifier": "id.indonesian",
+        "language": "id",
+        "name": "Bahasa Indonesia",
+        "englishName": "Unknown",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 20,
+        "name": "سُورَةُ طه",
+        "englishName": "Taa-Haa",
+        "englishNameTranslation": "Taa-Haa",
+        "numberOfAyahs": 135,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 25,
+      "juz": 16,
+      "manzil": 4,
+      "page": 313,
+      "ruku": 271,
+      "hizbQuarter": 125,
+      "sajda": false
+    }
+  ]
+}

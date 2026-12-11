@@ -1,0 +1,118 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": [
+    {
+      "number": 2782,
+      "text": "إِنَّهُۥ كَانَ فَرِيقٌۭ مِّنْ عِبَادِى يَقُولُونَ رَبَّنَآ ءَامَنَّا فَٱغْفِرْ لَنَا وَٱرْحَمْنَا وَأَنتَ خَيْرُ ٱلرَّٰحِمِينَ",
+      "edition": {
+        "identifier": "quran-uthmani",
+        "language": "ar",
+        "name": "القرآن الكريم برسم العثماني (uthmani)",
+        "englishName": "Uthmani",
+        "format": "text",
+        "type": "quran",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 23,
+        "name": "سُورَةُ المُؤۡمِنُونَ",
+        "englishName": "Al-Muminoon",
+        "englishNameTranslation": "The Believers",
+        "numberOfAyahs": 118,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 109,
+      "juz": 18,
+      "manzil": 4,
+      "page": 349,
+      "ruku": 300,
+      "hizbQuarter": 139,
+      "sajda": false
+    },
+    {
+      "number": 2782,
+      "text": "Indeed, there was a party of My servants who said, 'Our Lord, we have believed, so forgive us and have mercy upon us, and You are the best of the merciful.'",
+      "edition": {
+        "identifier": "en.sahih",
+        "language": "en",
+        "name": "Saheeh International",
+        "englishName": "Saheeh International",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 23,
+        "name": "سُورَةُ المُؤۡمِنُونَ",
+        "englishName": "Al-Muminoon",
+        "englishNameTranslation": "The Believers",
+        "numberOfAyahs": 118,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 109,
+      "juz": 18,
+      "manzil": 4,
+      "page": 349,
+      "ruku": 300,
+      "hizbQuarter": 139,
+      "sajda": false
+    },
+    {
+      "number": 2782,
+      "text": "میرے بندوں میں ایک گروہ تھا جو دعا کیا کرتا تھا کہ اے ہمارے پروردگار ہم ایمان لائے تو تُو ہم کو بخش دے اور ہم پر رحم کر اور تو سب سے بہتر رحم کرنے والا ہے",
+      "edition": {
+        "identifier": "ur.jalandhry",
+        "language": "ur",
+        "name": "جالندہری",
+        "englishName": "Fateh Muhammad Jalandhry",
+        "format": "text",
+        "type": "translation",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 23,
+        "name": "سُورَةُ المُؤۡمِنُونَ",
+        "englishName": "Al-Muminoon",
+        "englishNameTranslation": "The Believers",
+        "numberOfAyahs": 118,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 109,
+      "juz": 18,
+      "manzil": 4,
+      "page": 349,
+      "ruku": 300,
+      "hizbQuarter": 139,
+      "sajda": false
+    },
+    {
+      "number": 2782,
+      "text": "Sesungguhnya, ada segolongan dari hamba-hamba-Ku berdoa (di dunia): \"Ya Tuhan kami, kami telah beriman, maka ampunilah kami dan berilah kami rahmat dan Engkau adalah Pemberi rahmat Yang Paling Baik.",
+      "edition": {
+        "identifier": "id.indonesian",
+        "language": "id",
+        "name": "Bahasa Indonesia",
+        "englishName": "Unknown",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 23,
+        "name": "سُورَةُ المُؤۡمِنُونَ",
+        "englishName": "Al-Muminoon",
+        "englishNameTranslation": "The Believers",
+        "numberOfAyahs": 118,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 109,
+      "juz": 18,
+      "manzil": 4,
+      "page": 349,
+      "ruku": 300,
+      "hizbQuarter": 139,
+      "sajda": false
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": [
+    {
+      "number": 2109,
+      "text": "وَقُل رَّبِّ أَدْخِلْنِى مُدْخَلَ صِدْقٍۢ وَأَخْرِجْنِى مُخْرَجَ صِدْقٍۢ وَٱجْعَل لِّى مِن لَّدُنكَ سُلْطَٰنًۭا نَّصِيرًۭا",
+      "edition": {
+        "identifier": "quran-uthmani",
+        "language": "ar",
+        "name": "القرآن الكريم برسم العثماني (uthmani)",
+        "englishName": "Uthmani",
+        "format": "text",
+        "type": "quran",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 17,
+        "name": "سُورَةُ الإِسۡرَاءِ",
+        "englishName": "Al-Israa",
+        "englishNameTranslation": "The Night Journey",
+        "numberOfAyahs": 111,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 80,
+      "juz": 15,
+      "manzil": 4,
+      "page": 290,
+      "ruku": 248,
+      "hizbQuarter": 116,
+      "sajda": false
+    },
+    {
+      "number": 2109,
+      "text": "And say, \"My Lord, cause me to enter a sound entrance and to exit a sound exit and grant me from Yourself a supporting authority.\"",
+      "edition": {
+        "identifier": "en.sahih",
+        "language": "en",
+        "name": "Saheeh International",
+        "englishName": "Saheeh International",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 17,
+        "name": "سُورَةُ الإِسۡرَاءِ",
+        "englishName": "Al-Israa",
+        "englishNameTranslation": "The Night Journey",
+        "numberOfAyahs": 111,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 80,
+      "juz": 15,
+      "manzil": 4,
+      "page": 290,
+      "ruku": 248,
+      "hizbQuarter": 116,
+      "sajda": false
+    },
+    {
+      "number": 2109,
+      "text": "اور کہو کہ اے پروردگار مجھے (مدینے میں) اچھی طرح داخل کیجیو اور (مکے سے) اچھی طرح نکالیو۔ اور اپنے ہاں سے زور وقوت کو میرا مددگار بنائیو",
+      "edition": {
+        "identifier": "ur.jalandhry",
+        "language": "ur",
+        "name": "جالندہری",
+        "englishName": "Fateh Muhammad Jalandhry",
+        "format": "text",
+        "type": "translation",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 17,
+        "name": "سُورَةُ الإِسۡرَاءِ",
+        "englishName": "Al-Israa",
+        "englishNameTranslation": "The Night Journey",
+        "numberOfAyahs": 111,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 80,
+      "juz": 15,
+      "manzil": 4,
+      "page": 290,
+      "ruku": 248,
+      "hizbQuarter": 116,
+      "sajda": false
+    },
+    {
+      "number": 2109,
+      "text": "Dan katakanlah: \"Ya Tuhan-ku, masukkanlah aku secara masuk yang benar dan keluarkanlah (pula) aku secara keluar yang benar dan berikanlah kepadaku dari sisi Engkau kekuasaan yang menolong.",
+      "edition": {
+        "identifier": "id.indonesian",
+        "language": "id",
+        "name": "Bahasa Indonesia",
+        "englishName": "Unknown",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 17,
+        "name": "سُورَةُ الإِسۡرَاءِ",
+        "englishName": "Al-Israa",
+        "englishNameTranslation": "The Night Journey",
+        "numberOfAyahs": 111,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 80,
+      "juz": 15,
+      "manzil": 4,
+      "page": 290,
+      "ruku": 248,
+      "hizbQuarter": 116,
+      "sajda": false
+    }
+  ]
+}

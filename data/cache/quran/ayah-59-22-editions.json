@@ -1,0 +1,118 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": [
+    {
+      "number": 5148,
+      "text": "هُوَ ٱللَّهُ ٱلَّذِى لَآ إِلَٰهَ إِلَّا هُوَ ۖ عَٰلِمُ ٱلْغَيْبِ وَٱلشَّهَٰدَةِ ۖ هُوَ ٱلرَّحْمَٰنُ ٱلرَّحِيمُ",
+      "edition": {
+        "identifier": "quran-uthmani",
+        "language": "ar",
+        "name": "القرآن الكريم برسم العثماني (uthmani)",
+        "englishName": "Uthmani",
+        "format": "text",
+        "type": "quran",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 59,
+        "name": "سُورَةُ الحَشۡرِ",
+        "englishName": "Al-Hashr",
+        "englishNameTranslation": "The Exile",
+        "numberOfAyahs": 24,
+        "revelationType": "Medinan"
+      },
+      "numberInSurah": 22,
+      "juz": 28,
+      "manzil": 7,
+      "page": 548,
+      "ruku": 481,
+      "hizbQuarter": 219,
+      "sajda": false
+    },
+    {
+      "number": 5148,
+      "text": "He is Allah, other than whom there is no deity, Knower of the unseen and the witnessed. He is the Entirely Merciful, the Especially Merciful.",
+      "edition": {
+        "identifier": "en.sahih",
+        "language": "en",
+        "name": "Saheeh International",
+        "englishName": "Saheeh International",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 59,
+        "name": "سُورَةُ الحَشۡرِ",
+        "englishName": "Al-Hashr",
+        "englishNameTranslation": "The Exile",
+        "numberOfAyahs": 24,
+        "revelationType": "Medinan"
+      },
+      "numberInSurah": 22,
+      "juz": 28,
+      "manzil": 7,
+      "page": 548,
+      "ruku": 481,
+      "hizbQuarter": 219,
+      "sajda": false
+    },
+    {
+      "number": 5148,
+      "text": "وہی خدا ہے جس کے سوا کوئی معبود نہیں۔ پوشیدہ اور ظاہر کا جاننے والا ہے وہ بڑا مہربان نہایت رحم والا ہے",
+      "edition": {
+        "identifier": "ur.jalandhry",
+        "language": "ur",
+        "name": "جالندہری",
+        "englishName": "Fateh Muhammad Jalandhry",
+        "format": "text",
+        "type": "translation",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 59,
+        "name": "سُورَةُ الحَشۡرِ",
+        "englishName": "Al-Hashr",
+        "englishNameTranslation": "The Exile",
+        "numberOfAyahs": 24,
+        "revelationType": "Medinan"
+      },
+      "numberInSurah": 22,
+      "juz": 28,
+      "manzil": 7,
+      "page": 548,
+      "ruku": 481,
+      "hizbQuarter": 219,
+      "sajda": false
+    },
+    {
+      "number": 5148,
+      "text": "Dialah Allah Yang tiada Tuhan selain Dia, Yang Mengetahui yang ghaib dan yang nyata, Dialah Yang Maha Pemurah lagi Maha Penyayang.",
+      "edition": {
+        "identifier": "id.indonesian",
+        "language": "id",
+        "name": "Bahasa Indonesia",
+        "englishName": "Unknown",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 59,
+        "name": "سُورَةُ الحَشۡرِ",
+        "englishName": "Al-Hashr",
+        "englishNameTranslation": "The Exile",
+        "numberOfAyahs": 24,
+        "revelationType": "Medinan"
+      },
+      "numberInSurah": 22,
+      "juz": 28,
+      "manzil": 7,
+      "page": 548,
+      "ruku": 481,
+      "hizbQuarter": 219,
+      "sajda": false
+    }
+  ]
+}

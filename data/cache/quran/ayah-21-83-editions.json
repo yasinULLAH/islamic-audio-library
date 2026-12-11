@@ -1,0 +1,118 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": [
+    {
+      "number": 2566,
+      "text": "۞ وَأَيُّوبَ إِذْ نَادَىٰ رَبَّهُۥٓ أَنِّى مَسَّنِىَ ٱلضُّرُّ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+      "edition": {
+        "identifier": "quran-uthmani",
+        "language": "ar",
+        "name": "القرآن الكريم برسم العثماني (uthmani)",
+        "englishName": "Uthmani",
+        "format": "text",
+        "type": "quran",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 21,
+        "name": "سُورَةُ الأَنبِيَاءِ",
+        "englishName": "Al-Anbiyaa",
+        "englishNameTranslation": "The Prophets",
+        "numberOfAyahs": 112,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 83,
+      "juz": 17,
+      "manzil": 4,
+      "page": 329,
+      "ruku": 283,
+      "hizbQuarter": 132,
+      "sajda": false
+    },
+    {
+      "number": 2566,
+      "text": "And [mention] Job, when he called to his Lord, \"Indeed, adversity has touched me, and you are the Most Merciful of the merciful.\"",
+      "edition": {
+        "identifier": "en.sahih",
+        "language": "en",
+        "name": "Saheeh International",
+        "englishName": "Saheeh International",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 21,
+        "name": "سُورَةُ الأَنبِيَاءِ",
+        "englishName": "Al-Anbiyaa",
+        "englishNameTranslation": "The Prophets",
+        "numberOfAyahs": 112,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 83,
+      "juz": 17,
+      "manzil": 4,
+      "page": 329,
+      "ruku": 283,
+      "hizbQuarter": 132,
+      "sajda": false
+    },
+    {
+      "number": 2566,
+      "text": "اور ایوب کو (یاد کرو) جب انہوں نے اپنے پروردگار سے دعا کی کہ مجھے ایذا ہو رہی ہے اور تو سب سے بڑھ کر رحم کرنے والا ہے",
+      "edition": {
+        "identifier": "ur.jalandhry",
+        "language": "ur",
+        "name": "جالندہری",
+        "englishName": "Fateh Muhammad Jalandhry",
+        "format": "text",
+        "type": "translation",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 21,
+        "name": "سُورَةُ الأَنبِيَاءِ",
+        "englishName": "Al-Anbiyaa",
+        "englishNameTranslation": "The Prophets",
+        "numberOfAyahs": 112,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 83,
+      "juz": 17,
+      "manzil": 4,
+      "page": 329,
+      "ruku": 283,
+      "hizbQuarter": 132,
+      "sajda": false
+    },
+    {
+      "number": 2566,
+      "text": "dan (ingatlah kisah) Ayub, ketika ia menyeru Tuhannya: \"(Ya Tuhanku), sesungguhnya aku telah ditimpa penyakit dan Engkau adalah Tuhan Yang Maha Penyayang di antara semua penyayang\".",
+      "edition": {
+        "identifier": "id.indonesian",
+        "language": "id",
+        "name": "Bahasa Indonesia",
+        "englishName": "Unknown",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 21,
+        "name": "سُورَةُ الأَنبِيَاءِ",
+        "englishName": "Al-Anbiyaa",
+        "englishNameTranslation": "The Prophets",
+        "numberOfAyahs": 112,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 83,
+      "juz": 17,
+      "manzil": 4,
+      "page": 329,
+      "ruku": 283,
+      "hizbQuarter": 132,
+      "sajda": false
+    }
+  ]
+}

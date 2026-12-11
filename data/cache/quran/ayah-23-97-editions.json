@@ -1,0 +1,118 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": [
+    {
+      "number": 2770,
+      "text": "وَقُل رَّبِّ أَعُوذُ بِكَ مِنْ هَمَزَٰتِ ٱلشَّيَٰطِينِ",
+      "edition": {
+        "identifier": "quran-uthmani",
+        "language": "ar",
+        "name": "القرآن الكريم برسم العثماني (uthmani)",
+        "englishName": "Uthmani",
+        "format": "text",
+        "type": "quran",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 23,
+        "name": "سُورَةُ المُؤۡمِنُونَ",
+        "englishName": "Al-Muminoon",
+        "englishNameTranslation": "The Believers",
+        "numberOfAyahs": 118,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 97,
+      "juz": 18,
+      "manzil": 4,
+      "page": 348,
+      "ruku": 300,
+      "hizbQuarter": 139,
+      "sajda": false
+    },
+    {
+      "number": 2770,
+      "text": "And say, \"My Lord, I seek refuge in You from the incitements of the devils,",
+      "edition": {
+        "identifier": "en.sahih",
+        "language": "en",
+        "name": "Saheeh International",
+        "englishName": "Saheeh International",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 23,
+        "name": "سُورَةُ المُؤۡمِنُونَ",
+        "englishName": "Al-Muminoon",
+        "englishNameTranslation": "The Believers",
+        "numberOfAyahs": 118,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 97,
+      "juz": 18,
+      "manzil": 4,
+      "page": 348,
+      "ruku": 300,
+      "hizbQuarter": 139,
+      "sajda": false
+    },
+    {
+      "number": 2770,
+      "text": "اور کہو کہ اے پروردگار! میں شیطانوں کے وسوسوں سے تیری پناہ مانگتا ہو",
+      "edition": {
+        "identifier": "ur.jalandhry",
+        "language": "ur",
+        "name": "جالندہری",
+        "englishName": "Fateh Muhammad Jalandhry",
+        "format": "text",
+        "type": "translation",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 23,
+        "name": "سُورَةُ المُؤۡمِنُونَ",
+        "englishName": "Al-Muminoon",
+        "englishNameTranslation": "The Believers",
+        "numberOfAyahs": 118,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 97,
+      "juz": 18,
+      "manzil": 4,
+      "page": 348,
+      "ruku": 300,
+      "hizbQuarter": 139,
+      "sajda": false
+    },
+    {
+      "number": 2770,
+      "text": "Dan katakanlah: \"Ya Tuhanku aku berlindung kepada Engkau dari bisikan-bisikan syaitan.",
+      "edition": {
+        "identifier": "id.indonesian",
+        "language": "id",
+        "name": "Bahasa Indonesia",
+        "englishName": "Unknown",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 23,
+        "name": "سُورَةُ المُؤۡمِنُونَ",
+        "englishName": "Al-Muminoon",
+        "englishNameTranslation": "The Believers",
+        "numberOfAyahs": 118,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 97,
+      "juz": 18,
+      "manzil": 4,
+      "page": 348,
+      "ruku": 300,
+      "hizbQuarter": 139,
+      "sajda": false
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "note": "Short everyday Islamic phrases for children, new Muslims, travellers and voice assistants.",
+  "items": [
+    {"order": 1, "slug": "bismillah", "en": "Bismillah — In the name of Allah", "ar": "بِسْمِ اللَّهِ", "transliteration": "Bismillah", "en_translation": "In the name of Allah.", "source": "Quran 1:1"},
+    {"order": 2, "slug": "assalamu-alaikum", "en": "Assalamu Alaikum — Peace be upon you", "ar": "السَّلَامُ عَلَيْكُمْ", "transliteration": "Assalamu 'alaykum", "en_translation": "Peace be upon you.", "source": "Sahih Muslim 54"},
+    {"order": 3, "slug": "wa-alaikumus-salam", "en": "Wa Alaikumus Salam — And peace be upon you", "ar": "وَعَلَيْكُمُ السَّلَامُ", "transliteration": "Wa 'alaykumus-salam", "en_translation": "And peace be upon you.", "source": "Sahih Muslim 54"},
+    {"order": 4, "slug": "jazakallahu-khairan", "en": "JazakAllahu Khairan — May Allah reward you with good", "ar": "جَزَاكَ اللَّهُ خَيْرًا", "transliteration": "Jazakallahu khayran", "en_translation": "May Allah reward you with good.", "source": "Sunan Ibn Majah 1519"},
+    {"order": 5, "slug": "wa-iyyakum", "en": "Wa Iyyakum — And you too", "ar": "وَإِيَّاكُمْ", "transliteration": "Wa iyyakum", "en_translation": "And you too.", "source": "Common response to JazakAllahu Khairan"},
+    {"order": 6, "slug": "inshaallah", "en": "InshaAllah — If Allah wills", "ar": "إِنْ شَاءَ اللَّهُ", "transliteration": "In sha' Allah", "en_translation": "If Allah wills.", "source": "Quran 18:23-24"},
+    {"order": 7, "slug": "mashaallah", "en": "MashaAllah — What Allah has willed", "ar": "مَا شَاءَ اللَّهُ", "transliteration": "Ma sha' Allah", "en_translation": "What Allah has willed.", "source": "Sahih Bukhari 5425"},
+    {"order": 8, "slug": "barakallahu-feek", "en": "BarakAllahu Feek — May Allah bless you", "ar": "بَارَكَ اللَّهُ فِيكَ", "transliteration": "Barakallahu fik", "en_translation": "May Allah bless you.", "source": "Sunan Abi Dawud 3585"},
+    {"order": 9, "slug": "fi-amanillah", "en": "Fi Amanillah — In Allah's protection", "ar": "فِي أَمَانِ اللَّهِ", "transliteration": "Fi amanillah", "en_translation": "In the protection of Allah.", "source": "Widely used farewell"},
+    {"order": 10, "slug": "ameen", "en": "Ameen — O Allah, accept", "ar": "آمِينَ", "transliteration": "Amin", "en_translation": "O Allah, accept our supplication.", "source": "Sahih Bukhari 780"},
+    {"order": 11, "slug": "labbayk-allahumma-labbayk", "en": "Labbayk Allahumma Labbayk — Here I am, O Allah", "ar": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ", "transliteration": "Labbayk Allahumma labbayk", "en_translation": "Here I am, O Allah, here I am.", "source": "Sahih Bukhari 1549"},
+    {"order": 12, "slug": "eid-mubarak", "en": "Eid Mubarak — Blessed Eid", "ar": "عِيدٌ مُبَارَكٌ", "transliteration": "Eid Mubarak", "en_translation": "A blessed Eid.", "source": "Customary greeting"},
+    {"order": 13, "slug": "ramadan-mubarak", "en": "Ramadan Mubarak — Blessed Ramadan", "ar": "رَمَضَانُ مُبَارَكٌ", "transliteration": "Ramadan Mubarak", "en_translation": "A blessed Ramadan.", "source": "Customary greeting"},
+    {"order": 14, "slug": "rahimahullah", "en": "Rahimahullah — May Allah have mercy on him", "ar": "رَحِمَهُ اللَّهُ", "transliteration": "Rahimahullah", "en_translation": "May Allah have mercy on him.", "source": "Sahih Muslim 1631"},
+    {"order": 15, "slug": "radiyallahu-anhu", "en": "Radiyallahu Anhu — May Allah be pleased with him", "ar": "رَضِيَ اللَّهُ عَنْهُ", "transliteration": "Radiyallahu 'anhu", "en_translation": "May Allah be pleased with him.", "source": "Quran 9:100"},
+    {"order": 16, "slug": "sallallahu-alayhi-wa-sallam", "en": "Sallallahu Alayhi wa Sallam — Peace and blessings upon him", "ar": "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ", "transliteration": "Sallallahu 'alayhi wa sallam", "en_translation": "May Allah send prayers and peace upon him.", "source": "Quran 33:56"},
+    {"order": 17, "slug": "inna-lillahi-wa-inna-ilayhi-rajiun", "en": "Inna Lillahi wa Inna Ilayhi Raji'un", "ar": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ", "transliteration": "Inna lillahi wa inna ilayhi raji'un", "en_translation": "Indeed we belong to Allah, and indeed to Him we return.", "source": "Quran 2:156"},
+    {"order": 18, "slug": "tawakkalna-ala-allah", "en": "Tawakkalna 'ala Allah — We trust in Allah", "ar": "تَوَكَّلْنَا عَلَى اللَّهِ", "transliteration": "Tawakkalna 'alallah", "en_translation": "We place our trust in Allah.", "source": "Quran 7:89"}
+  ]
+}

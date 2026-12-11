@@ -1,0 +1,118 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": [
+    {
+      "number": 2791,
+      "text": "وَقُل رَّبِّ ٱغْفِرْ وَٱرْحَمْ وَأَنتَ خَيْرُ ٱلرَّٰحِمِينَ",
+      "edition": {
+        "identifier": "quran-uthmani",
+        "language": "ar",
+        "name": "القرآن الكريم برسم العثماني (uthmani)",
+        "englishName": "Uthmani",
+        "format": "text",
+        "type": "quran",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 23,
+        "name": "سُورَةُ المُؤۡمِنُونَ",
+        "englishName": "Al-Muminoon",
+        "englishNameTranslation": "The Believers",
+        "numberOfAyahs": 118,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 118,
+      "juz": 18,
+      "manzil": 4,
+      "page": 349,
+      "ruku": 300,
+      "hizbQuarter": 139,
+      "sajda": false
+    },
+    {
+      "number": 2791,
+      "text": "And, [O Muhammad], say, \"My Lord, forgive and have mercy, and You are the best of the merciful.\"",
+      "edition": {
+        "identifier": "en.sahih",
+        "language": "en",
+        "name": "Saheeh International",
+        "englishName": "Saheeh International",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 23,
+        "name": "سُورَةُ المُؤۡمِنُونَ",
+        "englishName": "Al-Muminoon",
+        "englishNameTranslation": "The Believers",
+        "numberOfAyahs": 118,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 118,
+      "juz": 18,
+      "manzil": 4,
+      "page": 349,
+      "ruku": 300,
+      "hizbQuarter": 139,
+      "sajda": false
+    },
+    {
+      "number": 2791,
+      "text": "اور خدا سے دعا کرو کہ میرے پروردگار مجھے بخش دے اور (مجھ پر) رحم کر اور تو سب سے بہتر رحم کرنے والا ہے",
+      "edition": {
+        "identifier": "ur.jalandhry",
+        "language": "ur",
+        "name": "جالندہری",
+        "englishName": "Fateh Muhammad Jalandhry",
+        "format": "text",
+        "type": "translation",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 23,
+        "name": "سُورَةُ المُؤۡمِنُونَ",
+        "englishName": "Al-Muminoon",
+        "englishNameTranslation": "The Believers",
+        "numberOfAyahs": 118,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 118,
+      "juz": 18,
+      "manzil": 4,
+      "page": 349,
+      "ruku": 300,
+      "hizbQuarter": 139,
+      "sajda": false
+    },
+    {
+      "number": 2791,
+      "text": "Dan katakanlah: \"Ya Tuhanku berilah ampun dan berilah rahmat, dan Engkau adalah Pemberi rahmat Yang Paling baik\".",
+      "edition": {
+        "identifier": "id.indonesian",
+        "language": "id",
+        "name": "Bahasa Indonesia",
+        "englishName": "Unknown",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 23,
+        "name": "سُورَةُ المُؤۡمِنُونَ",
+        "englishName": "Al-Muminoon",
+        "englishNameTranslation": "The Believers",
+        "numberOfAyahs": 118,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 118,
+      "juz": 18,
+      "manzil": 4,
+      "page": 349,
+      "ruku": 300,
+      "hizbQuarter": 139,
+      "sajda": false
+    }
+  ]
+}

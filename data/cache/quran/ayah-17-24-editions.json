@@ -1,0 +1,118 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": [
+    {
+      "number": 2053,
+      "text": "وَٱخْفِضْ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحْمَةِ وَقُل رَّبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًۭا",
+      "edition": {
+        "identifier": "quran-uthmani",
+        "language": "ar",
+        "name": "القرآن الكريم برسم العثماني (uthmani)",
+        "englishName": "Uthmani",
+        "format": "text",
+        "type": "quran",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 17,
+        "name": "سُورَةُ الإِسۡرَاءِ",
+        "englishName": "Al-Israa",
+        "englishNameTranslation": "The Night Journey",
+        "numberOfAyahs": 111,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 24,
+      "juz": 15,
+      "manzil": 4,
+      "page": 284,
+      "ruku": 242,
+      "hizbQuarter": 114,
+      "sajda": false
+    },
+    {
+      "number": 2053,
+      "text": "And lower to them the wing of humility out of mercy and say, \"My Lord, have mercy upon them as they brought me up [when I was] small.\"",
+      "edition": {
+        "identifier": "en.sahih",
+        "language": "en",
+        "name": "Saheeh International",
+        "englishName": "Saheeh International",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 17,
+        "name": "سُورَةُ الإِسۡرَاءِ",
+        "englishName": "Al-Israa",
+        "englishNameTranslation": "The Night Journey",
+        "numberOfAyahs": 111,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 24,
+      "juz": 15,
+      "manzil": 4,
+      "page": 284,
+      "ruku": 242,
+      "hizbQuarter": 114,
+      "sajda": false
+    },
+    {
+      "number": 2053,
+      "text": "اور عجزو نیاز سے ان کے آگے جھکے رہو اور ان کے حق میں دعا کرو کہ اے پروردگار جیسا انہوں نے مجھے بچپن میں (شفقت سے) پرورش کیا ہے تو بھی اُن (کے حال) پر رحمت فرما",
+      "edition": {
+        "identifier": "ur.jalandhry",
+        "language": "ur",
+        "name": "جالندہری",
+        "englishName": "Fateh Muhammad Jalandhry",
+        "format": "text",
+        "type": "translation",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 17,
+        "name": "سُورَةُ الإِسۡرَاءِ",
+        "englishName": "Al-Israa",
+        "englishNameTranslation": "The Night Journey",
+        "numberOfAyahs": 111,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 24,
+      "juz": 15,
+      "manzil": 4,
+      "page": 284,
+      "ruku": 242,
+      "hizbQuarter": 114,
+      "sajda": false
+    },
+    {
+      "number": 2053,
+      "text": "Dan rendahkanlah dirimu terhadap mereka berdua dengan penuh kesayangan dan ucapkanlah: \"Wahai Tuhanku, kasihilah mereka keduanya, sebagaimana mereka berdua telah mendidik aku waktu kecil\".",
+      "edition": {
+        "identifier": "id.indonesian",
+        "language": "id",
+        "name": "Bahasa Indonesia",
+        "englishName": "Unknown",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 17,
+        "name": "سُورَةُ الإِسۡرَاءِ",
+        "englishName": "Al-Israa",
+        "englishNameTranslation": "The Night Journey",
+        "numberOfAyahs": 111,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 24,
+      "juz": 15,
+      "manzil": 4,
+      "page": 284,
+      "ruku": 242,
+      "hizbQuarter": 114,
+      "sajda": false
+    }
+  ]
+}

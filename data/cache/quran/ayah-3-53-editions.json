@@ -1,0 +1,118 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": [
+    {
+      "number": 346,
+      "text": "رَبَّنَآ ءَامَنَّا بِمَآ أَنزَلْتَ وَٱتَّبَعْنَا ٱلرَّسُولَ فَٱكْتُبْنَا مَعَ ٱلشَّٰهِدِينَ",
+      "edition": {
+        "identifier": "quran-uthmani",
+        "language": "ar",
+        "name": "القرآن الكريم برسم العثماني (uthmani)",
+        "englishName": "Uthmani",
+        "format": "text",
+        "type": "quran",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 3,
+        "name": "سُورَةُ آلِ عِمۡرَانَ",
+        "englishName": "Aal-i-Imraan",
+        "englishNameTranslation": "The Family of Imraan",
+        "numberOfAyahs": 200,
+        "revelationType": "Medinan"
+      },
+      "numberInSurah": 53,
+      "juz": 3,
+      "manzil": 1,
+      "page": 57,
+      "ruku": 46,
+      "hizbQuarter": 23,
+      "sajda": false
+    },
+    {
+      "number": 346,
+      "text": "Our Lord, we have believed in what You revealed and have followed the messenger Jesus, so register us among the witnesses [to truth].\"",
+      "edition": {
+        "identifier": "en.sahih",
+        "language": "en",
+        "name": "Saheeh International",
+        "englishName": "Saheeh International",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 3,
+        "name": "سُورَةُ آلِ عِمۡرَانَ",
+        "englishName": "Aal-i-Imraan",
+        "englishNameTranslation": "The Family of Imraan",
+        "numberOfAyahs": 200,
+        "revelationType": "Medinan"
+      },
+      "numberInSurah": 53,
+      "juz": 3,
+      "manzil": 1,
+      "page": 57,
+      "ruku": 46,
+      "hizbQuarter": 23,
+      "sajda": false
+    },
+    {
+      "number": 346,
+      "text": "اے پروردگار جو (کتاب) تو نے نازل فرمائی ہے ہم اس پر ایمان لے آئے اور (تیرے) پیغمبر کے متبع ہو چکے تو ہم کو ماننے والوں میں لکھ رکھ",
+      "edition": {
+        "identifier": "ur.jalandhry",
+        "language": "ur",
+        "name": "جالندہری",
+        "englishName": "Fateh Muhammad Jalandhry",
+        "format": "text",
+        "type": "translation",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 3,
+        "name": "سُورَةُ آلِ عِمۡرَانَ",
+        "englishName": "Aal-i-Imraan",
+        "englishNameTranslation": "The Family of Imraan",
+        "numberOfAyahs": 200,
+        "revelationType": "Medinan"
+      },
+      "numberInSurah": 53,
+      "juz": 3,
+      "manzil": 1,
+      "page": 57,
+      "ruku": 46,
+      "hizbQuarter": 23,
+      "sajda": false
+    },
+    {
+      "number": 346,
+      "text": "Ya Tuhan kami, kami telah beriman kepada apa yang telah Engkau turunkan dan telah kami ikuti rasul, karena itu masukanlah kami ke dalam golongan orang-orang yang menjadi saksi (tentang keesaan Allah)\".",
+      "edition": {
+        "identifier": "id.indonesian",
+        "language": "id",
+        "name": "Bahasa Indonesia",
+        "englishName": "Unknown",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 3,
+        "name": "سُورَةُ آلِ عِمۡرَانَ",
+        "englishName": "Aal-i-Imraan",
+        "englishNameTranslation": "The Family of Imraan",
+        "numberOfAyahs": 200,
+        "revelationType": "Medinan"
+      },
+      "numberInSurah": 53,
+      "juz": 3,
+      "manzil": 1,
+      "page": 57,
+      "ruku": 46,
+      "hizbQuarter": 23,
+      "sajda": false
+    }
+  ]
+}

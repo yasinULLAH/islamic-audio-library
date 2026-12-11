@@ -1,0 +1,118 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": [
+    {
+      "number": 2929,
+      "text": "وَٱلَّذِينَ يَقُولُونَ رَبَّنَا هَبْ لَنَا مِنْ أَزْوَٰجِنَا وَذُرِّيَّٰتِنَا قُرَّةَ أَعْيُنٍۢ وَٱجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+      "edition": {
+        "identifier": "quran-uthmani",
+        "language": "ar",
+        "name": "القرآن الكريم برسم العثماني (uthmani)",
+        "englishName": "Uthmani",
+        "format": "text",
+        "type": "quran",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 25,
+        "name": "سُورَةُ الفُرۡقَانِ",
+        "englishName": "Al-Furqaan",
+        "englishNameTranslation": "The Criterion",
+        "numberOfAyahs": 77,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 74,
+      "juz": 19,
+      "manzil": 4,
+      "page": 366,
+      "ruku": 315,
+      "hizbQuarter": 146,
+      "sajda": false
+    },
+    {
+      "number": 2929,
+      "text": "And those who say, \"Our Lord, grant us from among our wives and offspring comfort to our eyes and make us an example for the righteous.\"",
+      "edition": {
+        "identifier": "en.sahih",
+        "language": "en",
+        "name": "Saheeh International",
+        "englishName": "Saheeh International",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 25,
+        "name": "سُورَةُ الفُرۡقَانِ",
+        "englishName": "Al-Furqaan",
+        "englishNameTranslation": "The Criterion",
+        "numberOfAyahs": 77,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 74,
+      "juz": 19,
+      "manzil": 4,
+      "page": 366,
+      "ruku": 315,
+      "hizbQuarter": 146,
+      "sajda": false
+    },
+    {
+      "number": 2929,
+      "text": "اور وہ جو (خدا سے) دعا مانگتے ہیں کہ اے پروردگار ہم کو ہماری بیویوں کی طرف سے (دل کا چین) اور اولاد کی طرف سے آنکھ کی ٹھنڈک عطا فرما اور ہمیں پرہیزگاروں کا امام بنا",
+      "edition": {
+        "identifier": "ur.jalandhry",
+        "language": "ur",
+        "name": "جالندہری",
+        "englishName": "Fateh Muhammad Jalandhry",
+        "format": "text",
+        "type": "translation",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 25,
+        "name": "سُورَةُ الفُرۡقَانِ",
+        "englishName": "Al-Furqaan",
+        "englishNameTranslation": "The Criterion",
+        "numberOfAyahs": 77,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 74,
+      "juz": 19,
+      "manzil": 4,
+      "page": 366,
+      "ruku": 315,
+      "hizbQuarter": 146,
+      "sajda": false
+    },
+    {
+      "number": 2929,
+      "text": "Dan orang orang yang berkata: \"Ya Tuhan kami, anugrahkanlah kepada kami isteri-isteri kami dan keturunan kami sebagai penyenang hati (kami), dan jadikanlah kami imam bagi orang-orang yang bertakwa.",
+      "edition": {
+        "identifier": "id.indonesian",
+        "language": "id",
+        "name": "Bahasa Indonesia",
+        "englishName": "Unknown",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 25,
+        "name": "سُورَةُ الفُرۡقَانِ",
+        "englishName": "Al-Furqaan",
+        "englishNameTranslation": "The Criterion",
+        "numberOfAyahs": 77,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 74,
+      "juz": 19,
+      "manzil": 4,
+      "page": 366,
+      "ruku": 315,
+      "hizbQuarter": 146,
+      "sajda": false
+    }
+  ]
+}

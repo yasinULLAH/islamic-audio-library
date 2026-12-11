@@ -1,0 +1,118 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": [
+    {
+      "number": 5149,
+      "text": "هُوَ ٱللَّهُ ٱلَّذِى لَآ إِلَٰهَ إِلَّا هُوَ ٱلْمَلِكُ ٱلْقُدُّوسُ ٱلسَّلَٰمُ ٱلْمُؤْمِنُ ٱلْمُهَيْمِنُ ٱلْعَزِيزُ ٱلْجَبَّارُ ٱلْمُتَكَبِّرُ ۚ سُبْحَٰنَ ٱللَّهِ عَمَّا يُشْرِكُونَ",
+      "edition": {
+        "identifier": "quran-uthmani",
+        "language": "ar",
+        "name": "القرآن الكريم برسم العثماني (uthmani)",
+        "englishName": "Uthmani",
+        "format": "text",
+        "type": "quran",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 59,
+        "name": "سُورَةُ الحَشۡرِ",
+        "englishName": "Al-Hashr",
+        "englishNameTranslation": "The Exile",
+        "numberOfAyahs": 24,
+        "revelationType": "Medinan"
+      },
+      "numberInSurah": 23,
+      "juz": 28,
+      "manzil": 7,
+      "page": 548,
+      "ruku": 481,
+      "hizbQuarter": 219,
+      "sajda": false
+    },
+    {
+      "number": 5149,
+      "text": "He is Allah, other than whom there is no deity, the Sovereign, the Pure, the Perfection, the Bestower of Faith, the Overseer, the Exalted in Might, the Compeller, the Superior. Exalted is Allah above whatever they associate with Him.",
+      "edition": {
+        "identifier": "en.sahih",
+        "language": "en",
+        "name": "Saheeh International",
+        "englishName": "Saheeh International",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 59,
+        "name": "سُورَةُ الحَشۡرِ",
+        "englishName": "Al-Hashr",
+        "englishNameTranslation": "The Exile",
+        "numberOfAyahs": 24,
+        "revelationType": "Medinan"
+      },
+      "numberInSurah": 23,
+      "juz": 28,
+      "manzil": 7,
+      "page": 548,
+      "ruku": 481,
+      "hizbQuarter": 219,
+      "sajda": false
+    },
+    {
+      "number": 5149,
+      "text": "وہی خدا ہے جس کے سوا کوئی عبادت کے لائق نہیں۔ بادشاہ (حقیقی) پاک ذات (ہر عیب سے) سلامتی امن دینے والا نگہبان غالب زبردست بڑائی والا۔ خدا ان لوگوں کے شریک مقرر کرنے سے پاک ہے",
+      "edition": {
+        "identifier": "ur.jalandhry",
+        "language": "ur",
+        "name": "جالندہری",
+        "englishName": "Fateh Muhammad Jalandhry",
+        "format": "text",
+        "type": "translation",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 59,
+        "name": "سُورَةُ الحَشۡرِ",
+        "englishName": "Al-Hashr",
+        "englishNameTranslation": "The Exile",
+        "numberOfAyahs": 24,
+        "revelationType": "Medinan"
+      },
+      "numberInSurah": 23,
+      "juz": 28,
+      "manzil": 7,
+      "page": 548,
+      "ruku": 481,
+      "hizbQuarter": 219,
+      "sajda": false
+    },
+    {
+      "number": 5149,
+      "text": "Dialah Allah Yang tiada Tuhan selain Dia, Raja, Yang Maha Suci, Yang Maha Sejahtera, Yang Mengaruniakan Keamanan, Yang Maha Memelihara, Yang Maha Perkasa, Yang Maha Kuasa, Yang Memiliki segala Keagungan, Maha Suci Allah dari apa yang mereka persekutukan.",
+      "edition": {
+        "identifier": "id.indonesian",
+        "language": "id",
+        "name": "Bahasa Indonesia",
+        "englishName": "Unknown",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 59,
+        "name": "سُورَةُ الحَشۡرِ",
+        "englishName": "Al-Hashr",
+        "englishNameTranslation": "The Exile",
+        "numberOfAyahs": 24,
+        "revelationType": "Medinan"
+      },
+      "numberInSurah": 23,
+      "juz": 28,
+      "manzil": 7,
+      "page": 548,
+      "ruku": 481,
+      "hizbQuarter": 219,
+      "sajda": false
+    }
+  ]
+}

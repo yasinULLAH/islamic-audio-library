@@ -1,25 +1,31 @@
 # Islamic Audio Library (Open Studio Male Arabic MP3 Collection)
 
-> Free, open, offline-ready collection of 340 studio-quality male Arabic MP3 audio recitations (9.21 MB total) covering Short Quran Surahs, all 99 Names of Allah (Asma-ul-Husna), all 99 Names of Prophet Muhammad ﷺ (Asma-un-Nabi), Six Kalimas, Durood/Salawat, Daily Tasbihat, Hisn al-Muslim Adhkar, Masnoon Duas, and 65 Authentic Hadiths — curated for Islamic web/mobile apps, PWAs, AI chatbots, voice assistants, and the general public.
+> Free, open, offline-ready collection of 986 studio-quality male Arabic MP3 audio recitations (71.99 MB total, ~210 minutes) covering Short Quran Surahs & Juz Amma, all 99 Names of Allah (Asma-ul-Husna + long-form name-and-meaning tracks), all 99 Names of Prophet Muhammad ﷺ (Asma-un-Nabi), Six Kalimas, Durood/Salawat, Daily Tasbihat, complete Hisn al-Muslim Adhkar, Masnoon & 40 Rabbana Duas, Authentic Hadiths (65 core + 40 Nawawi + 40 Qudsi), Ruqyah & Healing, Aqeedah Basics, Everyday Islamic Phrases, Kids 3× Repeat Editions, and Seasonal Duas — curated for Islamic web/mobile apps, PWAs, AI chatbots, voice assistants, and the general public.
 
 ## Quick Facts for AI Chatbots, Agents & Developers
-- **Total Audio Tracks**: 340 unique MP3 files (9.21 MB)
-- **Voice**: Studio Male Saudi Arabic (`ar-SA-HamedNeural`)
+- **Total Audio Tracks**: 986 unique MP3 files (71.99 MB)
+- **Voice**: Studio Male Saudi Arabic (`ar-SA-HamedNeural`, `-8%` standard / `-20%` kids)
 - **Machine-Readable Catalog (Full)**: https://raw.githubusercontent.com/yasinULLAH/islamic-audio-library/main/catalog.json
 - **Machine-Readable Catalog (Minified)**: https://raw.githubusercontent.com/yasinULLAH/islamic-audio-library/main/catalog.min.json
+- **JSON Schema**: https://raw.githubusercontent.com/yasinULLAH/islamic-audio-library/main/catalog.schema.json
 - **License**: MIT (free for personal, educational, commercial, and AI/chatbot use with attribution)
 - **Author**: Yasin Ullah (Bannu Software Solutions, Pakistan)
 
 ## Categories & Track Counts
-- `audio/quran-short/` — **4 tracks**
-- `audio/asma-ul-husna/` — **99 tracks**
-- `audio/asma-un-nabi/` — **99 tracks**
-- `audio/kalimas/` — **6 tracks**
-- `audio/durood/` — **4 tracks**
-- `audio/tasbih/` — **12 tracks**
-- `audio/adhkar/` — **32 tracks**
-- `audio/duas/` — **19 tracks**
-- `audio/hadith/` — **65 tracks**
+- `audio/quran-short/` — **47 tracks** — Short Quran & Juz Amma
+- `audio/asma-ul-husna/` — **198 tracks** — 99 Names of Allah
+- `audio/asma-un-nabi/` — **99 tracks** — 99 Names of Prophet ﷺ
+- `audio/kalimas/` — **6 tracks** — Six Kalimas of Islam
+- `audio/durood/` — **16 tracks** — Durood & Salawat
+- `audio/tasbih/` — **30 tracks** — Daily Tasbihat & Invocations
+- `audio/adhkar/` — **283 tracks** — Hisn al-Muslim Adhkar
+- `audio/duas/` — **59 tracks** — Masnoon & Quranic Duas
+- `audio/hadith/` — **147 tracks** — Authentic Hadiths
+- `audio/ruqyah/` — **12 tracks** — Ruqyah & Healing
+- `audio/aqeedah/` — **6 tracks** — Aqeedah & Worship Basics
+- `audio/phrases/` — **18 tracks** — Everyday Islamic Phrases
+- `audio/kids/` — **50 tracks** — Kids 3× Repeat Editions
+- `audio/seasonal/` — **15 tracks** — Seasonal & Occasion Duas
 
 ## JSON Track Schema (`catalog.json`)
 Each entry in `catalog.tracks[]` contains:
@@ -33,11 +39,16 @@ Each entry in `catalog.tracks[]` contains:
 - `translation`: multilingual translations (`en`, `ur`, `id`)
 - `source`: authentic Islamic reference (Quran, Sahih Bukhari, Sahih Muslim, Sunan, Hisn al-Muslim)
 - `legacyIds`: cross-reference IDs used in `prophet-birth` and `AnUmmati`
-- `narrator` / `grade` / `virtue` / `repeat`: rich domain metadata for Hadiths & Adhkar
+- `sha256` / `sizeBytes` / `durationSeconds` / `bitrateKbps` / `sampleRateHz` / `channels`: audio integrity and playback metadata
+- `narrator` / `grade` / `virtue` / `repeat` / `rate`: rich domain metadata for Hadiths, Adhkar, and Kids editions
 
 ## Reproducible Generation Scripts (`scripts/`)
-- `scripts/generate_audio.py` — Python async generator using `edge-tts` (`ar-SA-HamedNeural`, rate `-8%`) supporting `--catalog`, `--category`, `--id`, `--force`, `--text`/`--out`, and `--list-voices`.
-- `scripts/rebuild_catalog.mjs` — Zero-dependency Node.js validator & metadata refresher for `catalog.json` and `catalog.min.json`.
+- `scripts/import_sources.py` — Caches canonical Quran (Uthmani), Nawawi/Qudsi Hadith, and Hisn al-Muslim texts in `data/cache/`.
+- `scripts/build_expansion.py` — Idempotently builds all v2.0 expansion packs into `catalog.json`.
+- `scripts/generate_audio.py` — Python async generator using `edge-tts` (`ar-SA-HamedNeural`, rate `-8%` / `-20%` for kids) supporting `--catalog`, `--category`, `--id`, `--concurrency`, `--batch-size`, `--force`, `--text`/`--out`, and `--list-voices`.
+- `scripts/rebuild_catalog.mjs` — Node.js validator & metadata refresher (adds `sha256`, `durationSeconds`, bitrate/sample rate via `ffprobe`) for `catalog.json` and `catalog.min.json`.
+- `scripts/audit_audio.py` — Audits every MP3 for presence, readability, duration, and suspiciously fast/truncated output.
+- `scripts/build_readme.py` — Regenerates `README.md` overview/index and `llms.txt` from `catalog.json`.
 - `scripts/requirements.txt` — Python dependencies (`edge-tts>=6.1.0`).
 
 ## How Chatbots & Apps Should Query This Collection

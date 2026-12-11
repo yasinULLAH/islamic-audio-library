@@ -1,0 +1,118 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": [
+    {
+      "number": 2572,
+      "text": "وَزَكَرِيَّآ إِذْ نَادَىٰ رَبَّهُۥ رَبِّ لَا تَذَرْنِى فَرْدًۭا وَأَنتَ خَيْرُ ٱلْوَٰرِثِينَ",
+      "edition": {
+        "identifier": "quran-uthmani",
+        "language": "ar",
+        "name": "القرآن الكريم برسم العثماني (uthmani)",
+        "englishName": "Uthmani",
+        "format": "text",
+        "type": "quran",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 21,
+        "name": "سُورَةُ الأَنبِيَاءِ",
+        "englishName": "Al-Anbiyaa",
+        "englishNameTranslation": "The Prophets",
+        "numberOfAyahs": 112,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 89,
+      "juz": 17,
+      "manzil": 4,
+      "page": 329,
+      "ruku": 283,
+      "hizbQuarter": 132,
+      "sajda": false
+    },
+    {
+      "number": 2572,
+      "text": "And [mention] Zechariah, when he called to his Lord, \"My Lord, do not leave me alone [with no heir], while you are the best of inheritors.\"",
+      "edition": {
+        "identifier": "en.sahih",
+        "language": "en",
+        "name": "Saheeh International",
+        "englishName": "Saheeh International",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 21,
+        "name": "سُورَةُ الأَنبِيَاءِ",
+        "englishName": "Al-Anbiyaa",
+        "englishNameTranslation": "The Prophets",
+        "numberOfAyahs": 112,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 89,
+      "juz": 17,
+      "manzil": 4,
+      "page": 329,
+      "ruku": 283,
+      "hizbQuarter": 132,
+      "sajda": false
+    },
+    {
+      "number": 2572,
+      "text": "اور زکریا (کو یاد کرو) جب انہوں نے اپنے پروردگار کو پکارا کہ پروردگار مجھے اکیلا نہ چھوڑ اور تو سب سے بہتر وارث ہے",
+      "edition": {
+        "identifier": "ur.jalandhry",
+        "language": "ur",
+        "name": "جالندہری",
+        "englishName": "Fateh Muhammad Jalandhry",
+        "format": "text",
+        "type": "translation",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 21,
+        "name": "سُورَةُ الأَنبِيَاءِ",
+        "englishName": "Al-Anbiyaa",
+        "englishNameTranslation": "The Prophets",
+        "numberOfAyahs": 112,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 89,
+      "juz": 17,
+      "manzil": 4,
+      "page": 329,
+      "ruku": 283,
+      "hizbQuarter": 132,
+      "sajda": false
+    },
+    {
+      "number": 2572,
+      "text": "Dan (ingatlah kisah) Zakaria, tatkala ia menyeru Tuhannya: \"Ya Tuhanku janganlah Engkau membiarkan aku hidup seorang diri dan Engkaulah Waris Yang Paling Baik.",
+      "edition": {
+        "identifier": "id.indonesian",
+        "language": "id",
+        "name": "Bahasa Indonesia",
+        "englishName": "Unknown",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 21,
+        "name": "سُورَةُ الأَنبِيَاءِ",
+        "englishName": "Al-Anbiyaa",
+        "englishNameTranslation": "The Prophets",
+        "numberOfAyahs": 112,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 89,
+      "juz": 17,
+      "manzil": 4,
+      "page": 329,
+      "ruku": 283,
+      "hizbQuarter": 132,
+      "sajda": false
+    }
+  ]
+}

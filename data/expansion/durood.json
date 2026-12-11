@@ -1,0 +1,113 @@
+{
+  "note": "Salawat forms. Items marked 'Popular' are widely recited but have no directly authentic narration; they are included for completeness and labelled honestly.",
+  "items": [
+    {
+      "order": 5,
+      "slug": "salawat-for-family-and-wives",
+      "en": "Salawat on the Prophet, his wives and descendants",
+      "ar": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَأَزْوَاجِهِ وَذُرِّيَّتِهِ، كَمَا صَلَّيْتَ عَلَى آلِ إِبْرَاهِيمَ، وَبَارِكْ عَلَى مُحَمَّدٍ وَأَزْوَاجِهِ وَذُرِّيَّتِهِ، كَمَا بَارَكْتَ عَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ",
+      "transliteration": "Allahumma salli 'ala Muhammadin wa azwajihi wa dhurriyyatihi kama sallayta 'ala ali Ibrahima, wa barik 'ala Muhammadin wa azwajihi wa dhurriyyatihi kama barakta 'ala ali Ibrahima innaka Hamidun Majid",
+      "en_translation": "O Allah, send prayers upon Muhammad, his wives and his descendants, as You sent prayers upon the family of Ibrahim; and bless Muhammad, his wives and his descendants as You blessed the family of Ibrahim. Indeed You are Praiseworthy and Glorious.",
+      "source": "Sahih Bukhari 3369"
+    },
+    {
+      "order": 6,
+      "slug": "salawat-abdika-wa-rasulika",
+      "en": "Salawat: Your servant and Messenger",
+      "ar": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ عَبْدِكَ وَرَسُولِكَ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ، وَبَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَآلِ إِبْرَاهِيمَ",
+      "transliteration": "Allahumma salli 'ala Muhammadin 'abdika wa rasulika kama sallayta 'ala Ibrahima, wa barik 'ala Muhammadin wa 'ala ali Muhammadin kama barakta 'ala Ibrahima wa ali Ibrahima",
+      "en_translation": "O Allah, send prayers upon Muhammad, Your servant and Messenger, as You sent prayers upon Ibrahim; and bless Muhammad and the family of Muhammad as You blessed Ibrahim and the family of Ibrahim.",
+      "source": "Sahih Bukhari 3370"
+    },
+    {
+      "order": 7,
+      "slug": "short-salawat-family",
+      "en": "Short Salawat on the Prophet and his family",
+      "ar": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ",
+      "transliteration": "Allahumma salli 'ala Muhammadin wa 'ala ali Muhammad",
+      "en_translation": "O Allah, send prayers upon Muhammad and the family of Muhammad.",
+      "source": "Sahih Bukhari 3370 (wording)"
+    },
+    {
+      "order": 8,
+      "slug": "salawat-before-dua",
+      "en": "Salawat before supplication",
+      "ar": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ",
+      "transliteration": "Allahumma salli 'ala Muhammadin wa 'ala ali Muhammadin kama sallayta 'ala Ibrahima wa 'ala ali Ibrahima innaka Hamidun Majid",
+      "en_translation": "O Allah, send prayers upon Muhammad and the family of Muhammad as You sent prayers upon Ibrahim and the family of Ibrahim. Indeed You are Praiseworthy and Glorious.",
+      "source": "Sahih Bukhari 3370"
+    },
+    {
+      "order": 9,
+      "slug": "salawat-wa-sallim",
+      "en": "Salawat and peace upon the Prophet",
+      "ar": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَسَلِّمْ",
+      "transliteration": "Allahumma salli 'ala Muhammadin wa sallim",
+      "en_translation": "O Allah, send prayers and peace upon Muhammad.",
+      "source": "Sahih Muslim 408 (meaning)"
+    },
+    {
+      "order": 10,
+      "slug": "quranic-salawat-verse",
+      "en": "Quranic verse on Salawat (33:56)",
+      "ar": "إِنَّ اللَّهَ وَمَلَائِكَتَهُ يُصَلُّونَ عَلَى النَّبِيِّ، يَا أَيُّهَا الَّذِينَ آمَنُوا صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْلِيمًا",
+      "transliteration": "Innallaha wa mala'ikatahu yusalluna 'alan-Nabiyy, ya ayyuhal-ladhina amanu sallu 'alayhi wa sallimu taslima",
+      "en_translation": "Indeed, Allah and His angels send blessings upon the Prophet. O you who believe, send blessings upon him and greet him with peace.",
+      "source": "Quran 33:56"
+    },
+    {
+      "order": 11,
+      "slug": "salawat-al-fatih",
+      "en": "Salawat al-Fatih (The Opening)",
+      "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ الْفَاتِحِ لِمَا أُغْلِقَ، وَالْخَاتِمِ لِمَا سَبَقَ، نَاصِرِ الْحَقِّ بِالْحَقِّ، وَالْهَادِي إِلَى صِرَاطِكَ الْمُسْتَقِيمِ، وَعَلَى آلِهِ حَقَّ قَدْرِهِ وَمِقْدَارِهِ الْعَظِيمِ",
+      "transliteration": "Allahumma salli 'ala sayyidina Muhammadinil-Fatihi lima ughliq, wal-Khatimi lima sabaq, nasiril-haqqi bil-haqq, wal-hadi ila siratika al-mustaqim, wa 'ala alihi haqqa qadrihi wa miqdalihi al-'adhim",
+      "en_translation": "O Allah, send prayers upon our master Muhammad, the opener of what was closed, the seal of what came before, the helper of truth by truth, the guide to Your straight path, and upon his family with the honour and greatness due to him.",
+      "source": "Popular Salawat — widely recited, no direct hadith narration"
+    },
+    {
+      "order": 12,
+      "slug": "salawat-al-nariyah",
+      "en": "Salawat al-Nariyah / al-Kamilah",
+      "ar": "اللَّهُمَّ صَلِّ صَلَاةً كَامِلَةً وَسَلِّمْ سَلَامًا تَامًّا عَلَى سَيِّدِنَا مُحَمَّدٍ الَّذِي تَنْحَلُّ بِهِ الْعُقَدُ، وَتَنْفَرِجُ بِهِ الْكُرَبُ، وَتُقْضَى بِهِ الْحَوَائِجُ، وَتُنَالُ بِهِ الرَّغَائِبُ وَحُسْنُ الْخَوَاتِيمِ، وَيُسْتَسْقَى الْغَمَامُ بِوَجْهِهِ الْكَرِيمِ، وَعَلَى آلِهِ وَصَحْبِهِ فِي كُلِّ لَمْحَةٍ وَنَفَسٍ بِعَدَدِ كُلِّ مَعْلُومٍ لَكَ",
+      "transliteration": "Allahumma salli salatan kamilatan wa sallim salaman tamman 'ala sayyidina Muhammadinil-ladhi tanhallu bihil-'uqad, wa tanfariju bihil-kurab, wa tuqda bihil-hawa'ij, wa tunalu bihir-ragha'ibu wa husnul-khawatim, wa yustasqal-ghamamu biwajhihil-karim, wa 'ala alihi wa sahbihi fi kulli lamhatin wa nafasin bi'adadi kulli ma'lumin lak",
+      "en_translation": "O Allah, send a perfect prayer and complete peace upon our master Muhammad through whom knots are untied, hardships are relieved, needs are fulfilled, desires and good endings are attained, and clouds are asked for rain by his noble face — and upon his family and companions in every glance and breath, as many as all that is known to You.",
+      "source": "Popular Salawat — widely recited, no direct hadith narration"
+    },
+    {
+      "order": 13,
+      "slug": "durood-tanjeena",
+      "en": "Durood-e-Tanjeena (Salawat of Deliverance)",
+      "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ صَلَاةً تُنْجِينَا بِهَا مِنْ جَمِيعِ الْأَهْوَالِ وَالْآفَاتِ، وَتَقْضِي لَنَا بِهَا جَمِيعَ الْحَاجَاتِ، وَتُطَهِّرُنَا بِهَا مِنْ جَمِيعِ السَّيِّئَاتِ، وَتَرْفَعُنَا بِهَا عِنْدَكَ أَعْلَى الدَّرَجَاتِ، وَتُبَلِّغُنَا بِهَا أَقْصَى الْغَايَاتِ مِنْ جَمِيعِ الْخَيْرَاتِ فِي الْحَيَاةِ وَبَعْدَ الْمَمَاتِ",
+      "transliteration": "Allahumma salli 'ala sayyidina Muhammadin wa 'ala alihi wa sahbihi salatan tunjina biha min jami'il-ahwali wal-afat, wa taqdi lana biha jami'al-hajat, wa tutahhiruna biha min jami'is-sayyi'at, wa tarfa'una biha 'indaka a'lad-darajat, wa tuballighuna biha aqsal-ghayati min jami'il-khayrati fil-hayati wa ba'dal-mamat",
+      "en_translation": "O Allah, send prayers upon our master Muhammad, his family and companions — a prayer by which You save us from all terrors and calamities, fulfil all our needs, purify us from all evils, raise us to the highest ranks with You, and cause us to reach the furthest goals of every good in life and after death.",
+      "source": "Popular Salawat — widely recited, no direct hadith narration"
+    },
+    {
+      "order": 14,
+      "slug": "durood-shifa",
+      "en": "Durood-e-Shifa (Salawat of Healing)",
+      "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ طِبِّ الْقُلُوبِ وَدَوَائِهَا، وَعَافِيَةِ الْأَبْدَانِ وَشِفَائِهَا، وَنُورِ الْأَبْصَارِ وَضِيَائِهَا، وَعَلَى آلِهِ وَصَحْبِهِ وَسَلِّمْ",
+      "transliteration": "Allahumma salli 'ala sayyidina Muhammadin tibbil-qulubi wa dawa'iha, wa 'afiyatil-abdani wa shifa'iha, wa nuril-absari wa diya'iha, wa 'ala alihi wa sahbihi wa sallim",
+      "en_translation": "O Allah, send prayers upon our master Muhammad, the medicine of hearts and their cure, the health of bodies and their healing, the light of eyes and their radiance — and upon his family and companions, and grant peace.",
+      "source": "Popular Salawat — widely recited, no direct hadith narration"
+    },
+    {
+      "order": 15,
+      "slug": "durood-lakhi",
+      "en": "Durood-e-Lakhi (Salawat of Countless Rewards)",
+      "ar": "اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ عَدَدَ مَا فِي عِلْمِ اللَّهِ صَلَاةً دَائِمَةً بِدَوَامِ مُلْكِ اللَّهِ",
+      "transliteration": "Allahumma salli 'ala sayyidina Muhammadin wa 'ala alihi wa sahbihi 'adada ma fi 'ilmillahi salatan da'imatan bidawami mulkillah",
+      "en_translation": "O Allah, send prayers upon our master Muhammad, his family and companions, as many times as are in the knowledge of Allah — a prayer that lasts as long as the dominion of Allah.",
+      "source": "Popular Salawat — widely recited, no direct hadith narration"
+    },
+    {
+      "order": 16,
+      "slug": "salawat-on-the-unlettered-prophet-family",
+      "en": "Salawat on the Unlettered Prophet and his family",
+      "ar": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ النَّبِيِّ الْأُمِّيِّ وَعَلَى آلِهِ وَسَلِّمْ",
+      "transliteration": "Allahumma salli 'ala Muhammadinin-Nabiyyil-Ummiyyi wa 'ala alihi wa sallim",
+      "en_translation": "O Allah, send prayers and peace upon Muhammad, the unlettered Prophet, and upon his family.",
+      "source": "Sahih Ibn Khuzaymah — authentic wording"
+    }
+  ]
+}

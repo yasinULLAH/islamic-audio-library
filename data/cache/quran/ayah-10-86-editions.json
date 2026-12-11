@@ -1,0 +1,118 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": [
+    {
+      "number": 1450,
+      "text": "وَنَجِّنَا بِرَحْمَتِكَ مِنَ ٱلْقَوْمِ ٱلْكَٰفِرِينَ",
+      "edition": {
+        "identifier": "quran-uthmani",
+        "language": "ar",
+        "name": "القرآن الكريم برسم العثماني (uthmani)",
+        "englishName": "Uthmani",
+        "format": "text",
+        "type": "quran",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 10,
+        "name": "سُورَةُ يُونُسَ",
+        "englishName": "Yunus",
+        "englishNameTranslation": "Jonas",
+        "numberOfAyahs": 109,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 86,
+      "juz": 11,
+      "manzil": 3,
+      "page": 218,
+      "ruku": 180,
+      "hizbQuarter": 87,
+      "sajda": false
+    },
+    {
+      "number": 1450,
+      "text": "And save us by Your mercy from the disbelieving people.\"",
+      "edition": {
+        "identifier": "en.sahih",
+        "language": "en",
+        "name": "Saheeh International",
+        "englishName": "Saheeh International",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 10,
+        "name": "سُورَةُ يُونُسَ",
+        "englishName": "Yunus",
+        "englishNameTranslation": "Jonas",
+        "numberOfAyahs": 109,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 86,
+      "juz": 11,
+      "manzil": 3,
+      "page": 218,
+      "ruku": 180,
+      "hizbQuarter": 87,
+      "sajda": false
+    },
+    {
+      "number": 1450,
+      "text": "اور اپنی رحمت سے قوم کفار سے نجات بخش",
+      "edition": {
+        "identifier": "ur.jalandhry",
+        "language": "ur",
+        "name": "جالندہری",
+        "englishName": "Fateh Muhammad Jalandhry",
+        "format": "text",
+        "type": "translation",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 10,
+        "name": "سُورَةُ يُونُسَ",
+        "englishName": "Yunus",
+        "englishNameTranslation": "Jonas",
+        "numberOfAyahs": 109,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 86,
+      "juz": 11,
+      "manzil": 3,
+      "page": 218,
+      "ruku": 180,
+      "hizbQuarter": 87,
+      "sajda": false
+    },
+    {
+      "number": 1450,
+      "text": "dan selamatkanlah kami dengan rahmat Engkau dari (tipu daya) orang-orang yang kafir\".",
+      "edition": {
+        "identifier": "id.indonesian",
+        "language": "id",
+        "name": "Bahasa Indonesia",
+        "englishName": "Unknown",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 10,
+        "name": "سُورَةُ يُونُسَ",
+        "englishName": "Yunus",
+        "englishNameTranslation": "Jonas",
+        "numberOfAyahs": 109,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 86,
+      "juz": 11,
+      "manzil": 3,
+      "page": 218,
+      "ruku": 180,
+      "hizbQuarter": 87,
+      "sajda": false
+    }
+  ]
+}

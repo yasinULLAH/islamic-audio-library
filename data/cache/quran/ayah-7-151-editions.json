@@ -1,0 +1,118 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": [
+    {
+      "number": 1105,
+      "text": "قَالَ رَبِّ ٱغْفِرْ لِى وَلِأَخِى وَأَدْخِلْنَا فِى رَحْمَتِكَ ۖ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+      "edition": {
+        "identifier": "quran-uthmani",
+        "language": "ar",
+        "name": "القرآن الكريم برسم العثماني (uthmani)",
+        "englishName": "Uthmani",
+        "format": "text",
+        "type": "quran",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 7,
+        "name": "سُورَةُ الأَعۡرَافِ",
+        "englishName": "Al-A'raaf",
+        "englishNameTranslation": "The Heights",
+        "numberOfAyahs": 206,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 151,
+      "juz": 9,
+      "manzil": 2,
+      "page": 169,
+      "ruku": 139,
+      "hizbQuarter": 67,
+      "sajda": false
+    },
+    {
+      "number": 1105,
+      "text": "[Moses] said, \"My Lord, forgive me and my brother and admit us into Your mercy, for You are the most merciful of the merciful.\"",
+      "edition": {
+        "identifier": "en.sahih",
+        "language": "en",
+        "name": "Saheeh International",
+        "englishName": "Saheeh International",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 7,
+        "name": "سُورَةُ الأَعۡرَافِ",
+        "englishName": "Al-A'raaf",
+        "englishNameTranslation": "The Heights",
+        "numberOfAyahs": 206,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 151,
+      "juz": 9,
+      "manzil": 2,
+      "page": 169,
+      "ruku": 139,
+      "hizbQuarter": 67,
+      "sajda": false
+    },
+    {
+      "number": 1105,
+      "text": "تب انہوں نے دعا کی کہ اے میرے پروردگار مجھے اور میرے بھائی کو معاف فرما اور ہمیں اپنی رحمت میں داخل کر تو سب سے بڑھ کر رحم کرنے والا ہے",
+      "edition": {
+        "identifier": "ur.jalandhry",
+        "language": "ur",
+        "name": "جالندہری",
+        "englishName": "Fateh Muhammad Jalandhry",
+        "format": "text",
+        "type": "translation",
+        "direction": "rtl"
+      },
+      "surah": {
+        "number": 7,
+        "name": "سُورَةُ الأَعۡرَافِ",
+        "englishName": "Al-A'raaf",
+        "englishNameTranslation": "The Heights",
+        "numberOfAyahs": 206,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 151,
+      "juz": 9,
+      "manzil": 2,
+      "page": 169,
+      "ruku": 139,
+      "hizbQuarter": 67,
+      "sajda": false
+    },
+    {
+      "number": 1105,
+      "text": "Musa berdoa: \"Ya Tuhanku, ampunilah aku dan saudaraku dan masukkanlah kami ke dalam rahmat Engkau, dan Engkau adalah Maha Penyayang di antara para penyayang\".",
+      "edition": {
+        "identifier": "id.indonesian",
+        "language": "id",
+        "name": "Bahasa Indonesia",
+        "englishName": "Unknown",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      },
+      "surah": {
+        "number": 7,
+        "name": "سُورَةُ الأَعۡرَافِ",
+        "englishName": "Al-A'raaf",
+        "englishNameTranslation": "The Heights",
+        "numberOfAyahs": 206,
+        "revelationType": "Meccan"
+      },
+      "numberInSurah": 151,
+      "juz": 9,
+      "manzil": 2,
+      "page": 169,
+      "ruku": 139,
+      "hizbQuarter": 67,
+      "sajda": false
+    }
+  ]
+}

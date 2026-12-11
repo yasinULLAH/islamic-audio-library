@@ -1,0 +1,155 @@
+{
+  "note": "Seasonal and occasion-based supplications. Quranic and Hisn al-Muslim duplicates are intentionally excluded; those are already available in their canonical categories.",
+  "items": [
+    {
+      "order": 1,
+      "subcategory": "ramadan",
+      "slug": "allahumma-ballighna-ramadan",
+      "en": "O Allah, let us reach Ramadan",
+      "ar": "اللَّهُمَّ بَلِّغْنَا رَمَضَانَ",
+      "transliteration": "Allahumma ballighna Ramadan",
+      "en_translation": "O Allah, let us reach Ramadan.",
+      "source": "Widely recited supplication"
+    },
+    {
+      "order": 2,
+      "subcategory": "ramadan",
+      "slug": "ramadan-barakah",
+      "en": "O Allah, bless Rajab and Shaban and let us reach Ramadan",
+      "ar": "اللَّهُمَّ بَارِكْ لَنَا فِي رَجَبَ وَشَعْبَانَ وَبَلِّغْنَا رَمَضَانَ",
+      "transliteration": "Allahumma barik lana fi Rajaba wa Sha'bana wa ballighna Ramadan",
+      "en_translation": "O Allah, bless us in Rajab and Shaban and let us reach Ramadan.",
+      "source": "Widely recited supplication (weak chain; recite as general dua)"
+    },
+    {
+      "order": 3,
+      "subcategory": "ramadan",
+      "slug": "after-iftar",
+      "en": "After breaking the fast",
+      "ar": "ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ",
+      "transliteration": "Dhahaba az-zama'u wabtallatil-'uruqu wa thabatal-ajru in sha' Allah",
+      "en_translation": "Thirst has gone, the veins are moistened, and the reward is assured, if Allah wills.",
+      "source": "Sunan Abi Dawud 2357"
+    },
+    {
+      "order": 4,
+      "subcategory": "ramadan",
+      "slug": "mercy-that-encompasses-all",
+      "en": "By Your mercy that encompasses all things, forgive me",
+      "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِرَحْمَتِكَ الَّتِي وَسِعَتْ كُلَّ شَيْءٍ أَنْ تَغْفِرَ لِي",
+      "transliteration": "Allahumma inni as'aluka birahmatikal-lati wasi'at kulla shay'in an taghfira li",
+      "en_translation": "O Allah, I ask You by Your mercy that encompasses all things to forgive me.",
+      "source": "Jami' at-Tirmidhi 3541"
+    },
+    {
+      "order": 5,
+      "subcategory": "ramadan",
+      "slug": "dua-for-the-host",
+      "en": "Dua for the one who feeds you",
+      "ar": "اللَّهُمَّ بَارِكْ لَهُمْ فِيمَا رَزَقْتَهُمْ وَاغْفِرْ لَهُمْ وَارْحَمْهُمْ",
+      "transliteration": "Allahumma barik lahum fima razaqtahum waghfir lahum warhamhum",
+      "en_translation": "O Allah, bless them in what You have provided them, forgive them and have mercy on them.",
+      "source": "Sahih Muslim 2042"
+    },
+    {
+      "order": 6,
+      "subcategory": "ramadan",
+      "slug": "dua-for-the-fasting-person",
+      "en": "Dua for a fasting person who breaks fast with you",
+      "ar": "أَفْطَرَ عِنْدَكُمُ الصَّائِمُونَ، وَأَكَلَ طَعَامَكُمُ الْأَبْرَارُ، وَصَلَّتْ عَلَيْكُمُ الْمَلَائِكَةُ",
+      "transliteration": "Aftara 'indakumus-sa'imun, wa akala ta'amakumul-abrar, wa sallat 'alaykumul-mala'ikah",
+      "en_translation": "May the fasting break their fast with you, may the righteous eat your food, and may the angels send blessings upon you.",
+      "source": "Sunan Abi Dawud 3854"
+    },
+    {
+      "order": 7,
+      "subcategory": "eid",
+      "slug": "takbir-e-tashreeq",
+      "en": "Takbir-e-Tashreeq",
+      "ar": "اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، لَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، وَلِلَّهِ الْحَمْدُ",
+      "transliteration": "Allahu akbar, Allahu akbar, la ilaha illallah, wallahu akbar, Allahu akbar, wa lillahil-hamd",
+      "en_translation": "Allah is the Greatest, Allah is the Greatest; there is no god but Allah; Allah is the Greatest, Allah is the Greatest, and to Allah belongs all praise.",
+      "source": "Widely narrated Takbir of Tashreeq"
+    },
+    {
+      "order": 8,
+      "subcategory": "eid",
+      "slug": "eid-greeting",
+      "en": "Eid greeting — May Allah accept from us and from you",
+      "ar": "تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكُمْ",
+      "transliteration": "Taqabbalallahu minna wa minkum",
+      "en_translation": "May Allah accept from us and from you.",
+      "source": "Companion practice (Sahih narration of greeting)"
+    },
+    {
+      "order": 9,
+      "subcategory": "eid",
+      "slug": "accept-our-fasting-and-prayer",
+      "en": "O Allah, accept our fasting, prayer, bowing and prostration",
+      "ar": "اللَّهُمَّ تَقَبَّلْ مِنَّا صِيَامَنَا وَقِيَامَنَا وَرُكُوعَنَا وَسُجُودَنَا",
+      "transliteration": "Allahumma taqabbal minna siyamana wa qiyamana wa ruku'ana wa sujudana",
+      "en_translation": "O Allah, accept from us our fasting, our standing in prayer, our bowing and our prostration.",
+      "source": "Widely recited supplication"
+    },
+    {
+      "order": 10,
+      "subcategory": "hajj",
+      "slug": "tawaf-remembrance",
+      "en": "Tawaf remembrance",
+      "ar": "سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+      "transliteration": "SubhanAllah, walhamdulillah, wa la ilaha illallah, wallahu akbar, wa la hawla wa la quwwata illa billah",
+      "en_translation": "Glory be to Allah, praise be to Allah, there is no god but Allah, Allah is the Greatest, and there is no power or might except with Allah.",
+      "source": "Widely narrated Tawaf dhikr"
+    },
+    {
+      "order": 11,
+      "subcategory": "hajj",
+      "slug": "zamzam-dua",
+      "en": "Dua when drinking Zamzam",
+      "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَرِزْقًا وَاسِعًا وَشِفَاءً مِنْ كُلِّ دَاءٍ",
+      "transliteration": "Allahumma inni as'aluka 'ilman nafi'an wa rizqan wasi'an wa shifa'an min kulli da'",
+      "en_translation": "O Allah, I ask You for beneficial knowledge, abundant provision, and healing from every disease.",
+      "source": "Sunan Ibn Majah 3062 (Hasan)"
+    },
+    {
+      "order": 12,
+      "subcategory": "hajj",
+      "slug": "qurbani-dua",
+      "en": "Dua at the time of sacrifice",
+      "ar": "بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ، اللَّهُمَّ تَقَبَّلْ مِنِّي",
+      "transliteration": "Bismillahi wallahu akbar, Allahumma taqabbal minni",
+      "en_translation": "In the name of Allah, Allah is the Greatest; O Allah, accept this from me.",
+      "source": "Sahih Muslim 1966"
+    },
+    {
+      "order": 13,
+      "subcategory": "friday",
+      "slug": "friday-provision-dua",
+      "en": "O Allah, suffice me with what is lawful",
+      "ar": "اللَّهُمَّ أَغْنِنِي بِحَلَالِكَ عَنْ حَرَامِكَ، وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ",
+      "transliteration": "Allahumma aghnini bihalalika 'an haramika, wa aghnini bifadlika 'amman siwak",
+      "en_translation": "O Allah, enrich me with what is lawful so I have no need of what is unlawful, and enrich me by Your grace so I have no need of anyone besides You.",
+      "source": "Jami' at-Tirmidhi 3563"
+    },
+    {
+      "order": 14,
+      "subcategory": "friday",
+      "slug": "friday-salwat",
+      "en": "Friday Salawat",
+      "ar": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، وَبَارِكْ وَسَلِّمْ",
+      "transliteration": "Allahumma salli 'ala Muhammadin wa 'ala ali Muhammadin wa barik wa sallim",
+      "en_translation": "O Allah, send prayers upon Muhammad and the family of Muhammad, bless and grant peace.",
+      "source": "Sahih Bukhari 3370 (meaning)"
+    },
+    {
+      "order": 15,
+      "subcategory": "general",
+      "slug": "last-words-la-ilaha-illallah",
+      "en": "Make our last words the testimony of faith",
+      "ar": "اللَّهُمَّ اجْعَلْ آخِرَ كَلَامِنَا لَا إِلَهَ إِلَّا اللَّهُ",
+      "transliteration": "Allahumma ij'al akira kalamina la ilaha illallah",
+      "en_translation": "O Allah, make our last words: there is no god but Allah.",
+      "source": "Sunan Abi Dawud 3116"
+    }
+  ]
+}
