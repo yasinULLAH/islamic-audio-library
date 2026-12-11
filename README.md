@@ -150,9 +150,9 @@ def find_islamic_audio(query: str, category: str | None = None):
 | 10 | `audio/adhkar/morning/07-allah-is-sufficient-for-me-7x.mp3` | Allah Is Sufficient for Me (7x) | حَسْبِيَ اللَّهُ لَا إِلَهَ إِلَّا هُوَ عَلَيْهِ… | Sunan Abi Dawud 5081 |
 | 11 | `audio/adhkar/morning/08-protection-from-every-harm-3x.mp3` | Protection From Every Harm (3x) | بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ … | Sunan Abi Dawud 5088 · Tirmidhi 3388 |
 | 12 | `audio/adhkar/morning/09-contentment-with-allah-islam-muhammad-3x.mp3` | Contentment with Allah, Islam & Muhammad ﷺ (3x) | رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينً… | Musnad Ahmad 18967 · Abu Dawud 5072 |
-| 13 | `audio/adhkar/morning/10-comprehensive-dua-for-well-being-protectio.mp3` | Comprehensive Dua for Well-being & Protection | اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَاف… | Sunan Ibn Majah 3871 · Abu Dawud 5074 |
-| 14 | `audio/adhkar/morning/11-o-ever-living-o-sustainer-ya-hayyu-ya-qayy.mp3` | O Ever-Living, O Sustainer (Ya Hayyu Ya Qayyum) | يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ … | Al-Hakim · Sahih al-Targhib 661 |
-| 15 | `audio/adhkar/morning/12-upon-the-fitrah-of-islam-beneficial-knowle.mp3` | Upon the Fitrah of Islam & Beneficial Knowledge | أَصْبَحْنَا عَلَى فِطْرَةِ الْإِسْلَامِ، وَعَلَى… | Sunan Ibn Majah 925 · Musnad Ahmad |
+| 13 | `audio/adhkar/morning/10-comprehensive-dua-for-well-being.mp3` | Comprehensive Dua for Well-being & Protection | اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَاف… | Sunan Ibn Majah 3871 · Abu Dawud 5074 |
+| 14 | `audio/adhkar/morning/11-o-ever-living-o-sustainer-ya-hayyu-ya.mp3` | O Ever-Living, O Sustainer (Ya Hayyu Ya Qayyum) | يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ … | Al-Hakim · Sahih al-Targhib 661 |
+| 15 | `audio/adhkar/morning/12-upon-the-fitrah-of-islam-beneficial.mp3` | Upon the Fitrah of Islam & Beneficial Knowledge | أَصْبَحْنَا عَلَى فِطْرَةِ الْإِسْلَامِ، وَعَلَى… | Sunan Ibn Majah 925 · Musnad Ahmad |
 | 16 | `audio/adhkar/evening/01-comprehensive-evening-supplication-amsayna.mp3` | Comprehensive Evening Supplication (Amsayna) | أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَ… | Sahih Muslim 2723 |
 | 17 | `audio/adhkar/evening/02-by-you-we-enter-the-evening.mp3` | By You We Enter the Evening | اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا،… | Jami' at-Tirmidhi 3391 |
 | 18 | `audio/adhkar/evening/03-refuge-from-all-evil-of-creation-3x.mp3` | Refuge from All Evil of Creation (3x) | أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَ… | Sahih Muslim 2709 |
@@ -166,10 +166,10 @@ def find_islamic_audio(query: str, category: str | None = None):
 | 26 | `audio/adhkar/sleep/03-protection-on-the-day-of-resurrection-3x.mp3` | Protection on the Day of Resurrection (3x) | اللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَا… | Sunan Abi Dawud 5045 (Sahih) |
 | 27 | `audio/adhkar/waking/01-upon-waking-up-from-sleep.mp3` | Upon Waking Up From Sleep | الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا … | Sahih Bukhari 6312 |
 | 28 | `audio/adhkar/waking/02-gratitude-for-health-returning-of-soul.mp3` | Gratitude for Health & Returning of Soul | الْحَمْدُ لِلَّهِ الَّذِي عَافَانِي فِي جَسَدِي،… | Jami' at-Tirmidhi 3401 (Hasan) |
-| 29 | `audio/adhkar/waking/03-waking-up-during-the-night-guaranteed-acce.mp3` | Waking Up During the Night (Guaranteed Acceptance) | لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ ل… | Sahih Bukhari 1154 |
+| 29 | `audio/adhkar/waking/03-waking-up-during-the-night-guaranteed.mp3` | Waking Up During the Night (Guaranteed Acceptance) | لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ ل… | Sahih Bukhari 1154 |
 | 30 | `audio/adhkar/waking/04-supplication-after-completing-wudu.mp3` | Supplication After Completing Wudu | أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ… | Sahih Muslim 234 · Tirmidhi 55 |
 | 31 | `audio/adhkar/waking/05-supplication-after-the-adhan.mp3` | Supplication After the Adhan | اللَّهُمَّ رَبَّ هَذِهِ الدَّعْوَةِ التَّامَّةِ،… | Sahih Bukhari 614 |
-| 32 | `audio/adhkar/waking/06-expiation-of-a-gathering-kaffarat-al-majli.mp3` | Expiation of a Gathering (Kaffarat al-Majlis) | سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، أَشْهَدُ أَ… | Sunan Abi Dawud 4859 · Tirmidhi 3433 |
+| 32 | `audio/adhkar/waking/06-expiation-of-a-gathering-kaffarat-al.mp3` | Expiation of a Gathering (Kaffarat al-Majlis) | سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، أَشْهَدُ أَ… | Sunan Abi Dawud 4859 · Tirmidhi 3433 |
 
 ### Masnoon Duas (`audio/duas/`)
 | # | File | Title (EN) | Arabic Preview | Source |
@@ -200,71 +200,71 @@ def find_islamic_audio(query: str, category: str | None = None):
 
 | # | File | Title (EN) | Arabic Preview | Source |
 |---:|---|---|---|---|
-| 1 | `audio/hadith/01-whoever-sends-blessings-upon-me-once.mp3` | Whoever sends blessings upon me once | مَنْ صَلَّى عَلَيَّ وَاحِدَةً صَلَّى اللَّهُ عَل… | Sahih Muslim 408 |
-| 2 | `audio/hadith/02-actions-are-judged-only-by-intentions.mp3` | Actions are judged only by intentions | إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا ل… | Sahih Bukhari 1 · Muslim 1907 |
+| 1 | `audio/hadith/01-whoever-sends-blessings-upon-me-once-allah.mp3` | Whoever sends blessings upon me once, Allah sends blessings upon him ten | مَنْ صَلَّى عَلَيَّ وَاحِدَةً صَلَّى اللَّهُ عَل… | Sahih Muslim 408 |
+| 2 | `audio/hadith/02-actions-are-judged-only-by-intentions-and.mp3` | Actions are judged only by intentions, and every person shall have only  | إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا ل… | Sahih Bukhari 1 · Muslim 1907 |
 | 3 | `audio/hadith/03-none-of-you-truly-believes-until-i-am-more.mp3` | None of you truly believes until I am more beloved to him than his fathe | لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى أَكُونَ أَحَبَّ إ… | Sahih Bukhari 15 · Muslim 44 |
-| 4 | `audio/hadith/04-the-merciful-are-shown-mercy-by-the-most-m.mp3` | The merciful are shown mercy by the Most Merciful | الرَّاحِمُونَ يَرْحَمُهُمُ الرَّحْمَنُ، ارْحَمُو… | Jami' at-Tirmidhi 1924 |
-| 5 | `audio/hadith/05-indeed.mp3` | Indeed | إِنَّمَا بُعِثْتُ لِأُتَمِّمَ صَالِحَ الْأَخْلَا… | Musnad Ahmad 8952 · Al-Adab al-Mufrad 273 |
-| 6 | `audio/hadith/06-the-best-of-you-are-those-who-are-best-to.mp3` | The best of you are those who are best to their families | خَيْرُكُمْ خَيْرُكُمْ لِأَهْلِهِ، وَأَنَا خَيْرُ… | Jami' at-Tirmidhi 3895 |
+| 4 | `audio/hadith/04-the-merciful-are-shown-mercy-by-the-most.mp3` | The merciful are shown mercy by the Most Merciful | الرَّاحِمُونَ يَرْحَمُهُمُ الرَّحْمَنُ، ارْحَمُو… | Jami' at-Tirmidhi 1924 |
+| 5 | `audio/hadith/05-indeed-i-was-sent-solely-to-perfect-noble.mp3` | Indeed, I was sent solely to perfect noble moral character | إِنَّمَا بُعِثْتُ لِأُتَمِّمَ صَالِحَ الْأَخْلَا… | Musnad Ahmad 8952 · Al-Adab al-Mufrad 273 |
+| 6 | `audio/hadith/06-the-best-of-you-are-those-who-are-best-to.mp3` | The best of you are those who are best to their families, and I am the b | خَيْرُكُمْ خَيْرُكُمْ لِأَهْلِهِ، وَأَنَا خَيْرُ… | Jami' at-Tirmidhi 3895 |
 | 7 | `audio/hadith/07-the-best-among-you-are-those-who-learn-the.mp3` | The best among you are those who learn the Quran and teach it | خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ | Sahih Bukhari 5027 |
 | 8 | `audio/hadith/08-the-closest-of-people-to-me-on-the-day-of.mp3` | The closest of people to me on the Day of Resurrection will be those who | أَوْلَى النَّاسِ بِي يَوْمَ الْقِيَامَةِ أَكْثَر… | Jami' at-Tirmidhi 484 |
-| 9 | `audio/hadith/09-two-words-are-light-on-the-tongue.mp3` | Two words are light on the tongue | كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ، ثَقِي… | Sahih Bukhari 6406 · Muslim 2694 |
+| 9 | `audio/hadith/09-two-words-are-light-on-the-tongue-heavy-on.mp3` | Two words are light on the tongue, heavy on the Scale, and beloved to th | كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ، ثَقِي… | Sahih Bukhari 6406 · Muslim 2694 |
 | 10 | `audio/hadith/10-a-true-muslim-is-one-from-whose-tongue-and.mp3` | A true Muslim is one from whose tongue and hand others are safe | الْمُسْلِمُ مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَ… | Sahih Bukhari 10 · Muslim 40 |
-| 11 | `audio/hadith/11-none-of-you-truly-believes-until-he-loves.mp3` | None of you truly believes until he loves for his brother what he loves  | لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لأَخِيهِ … | Sahih Bukhari 13 · Muslim 45 |
-| 12 | `audio/hadith/12-your-smile-in-the-face-of-your-brother-is.mp3` | Your smile in the face of your brother is an act of charity | تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ | Jami' at-Tirmidhi 1956 |
-| 13 | `audio/hadith/13-be-in-this-world-as-if-you-were-a-stranger.mp3` | Be in this world as if you were a stranger or a traveler passing along a | كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ أَوْ عَابِ… | Sahih Bukhari 6416 |
-| 14 | `audio/hadith/14-whoever-treads-a-path-seeking-knowledge.mp3` | Whoever treads a path seeking knowledge | مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَ… | Sahih Muslim 2699 |
-| 15 | `audio/hadith/15-whoever-relieves-a-believers-distress-in-t.mp3` | Whoever relieves a believer's distress in this world | مَنْ نَفَّسَ عَنْ مُؤْمِنٍ كُرْبَةً مِنْ كُرَبِ … | Sahih Muslim 2699 |
-| 16 | `audio/hadith/16-the-strong-person-is-not-the-one-who-overc.mp3` | The strong person is not the one who overcomes others in wrestling | لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّد… | Sahih Bukhari 6114 · Muslim 2609 |
-| 17 | `audio/hadith/17-the-most-beloved-deeds-to-allah-are-those.mp3` | The most beloved deeds to Allah are those done consistently | أَحَبُّ الأَعْمَالِ إِلَى اللَّهِ أَدْوَمُهَا وَ… | Sahih Bukhari 6464 · Muslim 782 |
-| 18 | `audio/hadith/18-charity-never-decreases-wealth.mp3` | Charity never decreases wealth | مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ، وَمَا زَادَ ال… | Sahih Muslim 2588 |
-| 19 | `audio/hadith/19-wondrous-is-the-affair-of-the-believer.mp3` | Wondrous is the affair of the believer | عَجَبًا لِأَمْرِ الْمُؤْمِنِ، إِنَّ أَمْرَهُ كُل… | Sahih Muslim 2999 |
-| 20 | `audio/hadith/20-the-true-miser-is-the-one-in-whose-presenc.mp3` | The true miser is the one in whose presence I am mentioned and he does n | الْبَخِيلُ الَّذِي مَنْ ذُكِرْتُ عِنْدَهُ فَلَمْ… | Jami' at-Tirmidhi 3546 |
-| 21 | `audio/hadith/21-supplication-dua-is-the-very-essence-of-wo.mp3` | Supplication (Dua) is the very essence of worship | الدُّعَاءُ هُوَ الْعِبَادَةُ | Sunan Abi Dawud 1479 · Tirmidhi 2969 |
-| 22 | `audio/hadith/22-a-good.mp3` | A good | الْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ | Sahih Bukhari 2989 · Muslim 1009 |
-| 23 | `audio/hadith/23-make-things-easy-and-do-not-make-them-diff.mp3` | Make things easy and do not make them difficult | يَسِّرُوا وَلاَ تُعَسِّرُوا، وَبَشِّرُوا وَلاَ ت… | Sahih Bukhari 69 · Muslim 1734 |
-| 24 | `audio/hadith/24-whomever-allah-intends-goodness-for.mp3` | Whomever Allah intends goodness for | مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي… | Sahih Bukhari 71 · Muslim 1037 |
-| 25 | `audio/hadith/25-purity-is-half-of-faith.mp3` | Purity is half of faith | الطُّهُورُ شَطْرُ الْإِيمَانِ، وَالْحَمْدُ لِلَّ… | Sahih Muslim 223 |
-| 26 | `audio/hadith/26-part-of-the-perfection-of-ones-islam-is-le.mp3` | Part of the perfection of one's Islam is leaving alone that which does n | مِنْ حُسْنِ إِسْلَامِ الْمَرْءِ تَرْكُهُ مَا لَا… | Jami' at-Tirmidhi 2317 |
-| 27 | `audio/hadith/27-fear-allah-wherever-you-are.mp3` | Fear Allah wherever you are | اتَّقِ اللَّهَ حَيْثُمَا كُنْتَ، وَأَتْبِعِ السَ… | Jami' at-Tirmidhi 1987 |
-| 28 | `audio/hadith/28-do-not-envy-one-another.mp3` | Do not envy one another | لَا تَحَاسَدُوا، وَلَا تَبَاغَضُوا، وَلَا تَدَاب… | Sahih Muslim 2564 |
-| 29 | `audio/hadith/29-allah-will-not-show-mercy-to-one-who-does.mp3` | Allah will not show mercy to one who does not show mercy to people | لَا يَرْحَمُ اللَّهُ مَنْ لَا يَرْحَمُ النَّاسَ | Sahih Bukhari 7376 · Muslim 2319 |
-| 30 | `audio/hadith/30-indeed.mp3` | Indeed | إِنَّ اللَّهَ لَا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَ… | Sahih Muslim 2564 |
-| 31 | `audio/hadith/31-indeed.mp3` | Indeed | إِنَّ مِنْ أَفْضَلِ أَيَّامِكُمْ يَوْمَ الْجُمُع… | Sunan Abi Dawud 1047 |
-| 32 | `audio/hadith/32-seeking-knowledge-is-an-obligation-upon-ev.mp3` | Seeking knowledge is an obligation upon every Muslim | طَلَبُ الْعِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ | Sunan Ibn Majah 224 |
-| 33 | `audio/hadith/33-the-closest-a-servant-comes-to-his-lord-is.mp3` | The closest a servant comes to his Lord is while prostrating | أَقْرَبُ مَا يَكُونُ الْعَبْدُ مِنْ رَبِّهِ وَهُ… | Sahih Muslim 482 |
+| 11 | `audio/hadith/11-none-of-you-truly-believes-until-he-loves-for.mp3` | None of you truly believes until he loves for his brother what he loves  | لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لأَخِيهِ … | Sahih Bukhari 13 · Muslim 45 |
+| 12 | `audio/hadith/12-your-smile-in-the-face-of-your-brother-is-an.mp3` | Your smile in the face of your brother is an act of charity | تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ | Jami' at-Tirmidhi 1956 |
+| 13 | `audio/hadith/13-be-in-this-world-as-if-you-were-a-stranger-or.mp3` | Be in this world as if you were a stranger or a traveler passing along a | كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ أَوْ عَابِ… | Sahih Bukhari 6416 |
+| 14 | `audio/hadith/14-whoever-treads-a-path-seeking-knowledge-allah.mp3` | Whoever treads a path seeking knowledge, Allah makes easy for him a path | مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَ… | Sahih Muslim 2699 |
+| 15 | `audio/hadith/15-whoever-relieves-a-believers-distress-in-this.mp3` | Whoever relieves a believer's distress in this world, Allah will relieve | مَنْ نَفَّسَ عَنْ مُؤْمِنٍ كُرْبَةً مِنْ كُرَبِ … | Sahih Muslim 2699 |
+| 16 | `audio/hadith/16-the-strong-person-is-not-the-one-who.mp3` | The strong person is not the one who overcomes others in wrestling | لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّد… | Sahih Bukhari 6114 · Muslim 2609 |
+| 17 | `audio/hadith/17-the-most-beloved-deeds-to-allah-are-those.mp3` | The most beloved deeds to Allah are those done consistently, even if sma | أَحَبُّ الأَعْمَالِ إِلَى اللَّهِ أَدْوَمُهَا وَ… | Sahih Bukhari 6464 · Muslim 782 |
+| 18 | `audio/hadith/18-charity-never-decreases-wealth-and-allah-only.mp3` | Charity never decreases wealth, and Allah only increases a servant in ho | مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ، وَمَا زَادَ ال… | Sahih Muslim 2588 |
+| 19 | `audio/hadith/19-wondrous-is-the-affair-of-the-believer-for.mp3` | Wondrous is the affair of the believer, for all his affairs are good: if | عَجَبًا لِأَمْرِ الْمُؤْمِنِ، إِنَّ أَمْرَهُ كُل… | Sahih Muslim 2999 |
+| 20 | `audio/hadith/20-the-true-miser-is-the-one-in-whose-presence-i.mp3` | The true miser is the one in whose presence I am mentioned and he does n | الْبَخِيلُ الَّذِي مَنْ ذُكِرْتُ عِنْدَهُ فَلَمْ… | Jami' at-Tirmidhi 3546 |
+| 21 | `audio/hadith/21-supplication-dua-is-the-very-essence-of.mp3` | Supplication (Dua) is the very essence of worship | الدُّعَاءُ هُوَ الْعِبَادَةُ | Sunan Abi Dawud 1479 · Tirmidhi 2969 |
+| 22 | `audio/hadith/22-a-good-kind-word-is-charity.mp3` | A good, kind word is charity | الْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ | Sahih Bukhari 2989 · Muslim 1009 |
+| 23 | `audio/hadith/23-make-things-easy-and-do-not-make-them.mp3` | Make things easy and do not make them difficult | يَسِّرُوا وَلاَ تُعَسِّرُوا، وَبَشِّرُوا وَلاَ ت… | Sahih Bukhari 69 · Muslim 1734 |
+| 24 | `audio/hadith/24-whomever-allah-intends-goodness-for-he-grants.mp3` | Whomever Allah intends goodness for, He grants him deep understanding of | مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي… | Sahih Bukhari 71 · Muslim 1037 |
+| 25 | `audio/hadith/25-purity-is-half-of-faith-alhamdulillah-fills.mp3` | Purity is half of faith, Alhamdulillah fills the Scale, and SubhanAllah  | الطُّهُورُ شَطْرُ الْإِيمَانِ، وَالْحَمْدُ لِلَّ… | Sahih Muslim 223 |
+| 26 | `audio/hadith/26-part-of-the-perfection-of-ones-islam-is.mp3` | Part of the perfection of one's Islam is leaving alone that which does n | مِنْ حُسْنِ إِسْلَامِ الْمَرْءِ تَرْكُهُ مَا لَا… | Jami' at-Tirmidhi 2317 |
+| 27 | `audio/hadith/27-fear-allah-wherever-you-are-follow-a-bad-deed.mp3` | Fear Allah wherever you are, follow a bad deed with a good deed to erase | اتَّقِ اللَّهَ حَيْثُمَا كُنْتَ، وَأَتْبِعِ السَ… | Jami' at-Tirmidhi 1987 |
+| 28 | `audio/hadith/28-do-not-envy-one-another-do-not-hate-one.mp3` | Do not envy one another, do not hate one another, do not turn away from  | لَا تَحَاسَدُوا، وَلَا تَبَاغَضُوا، وَلَا تَدَاب… | Sahih Muslim 2564 |
+| 29 | `audio/hadith/29-allah-will-not-show-mercy-to-one-who-does-not.mp3` | Allah will not show mercy to one who does not show mercy to people | لَا يَرْحَمُ اللَّهُ مَنْ لَا يَرْحَمُ النَّاسَ | Sahih Bukhari 7376 · Muslim 2319 |
+| 30 | `audio/hadith/30-indeed-allah-does-not-look-at-your.mp3` | Indeed, Allah does not look at your appearances or wealth, but He looks  | إِنَّ اللَّهَ لَا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَ… | Sahih Muslim 2564 |
+| 31 | `audio/hadith/31-indeed-among-the-best-of-your-days-is-friday.mp3` | Indeed, among the best of your days is Friday | إِنَّ مِنْ أَفْضَلِ أَيَّامِكُمْ يَوْمَ الْجُمُع… | Sunan Abi Dawud 1047 |
+| 32 | `audio/hadith/32-seeking-knowledge-is-an-obligation-upon-every.mp3` | Seeking knowledge is an obligation upon every Muslim | طَلَبُ الْعِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ | Sunan Ibn Majah 224 |
+| 33 | `audio/hadith/33-the-closest-a-servant-comes-to-his-lord-is.mp3` | The closest a servant comes to his Lord is while prostrating, so increas | أَقْرَبُ مَا يَكُونُ الْعَبْدُ مِنْ رَبِّهِ وَهُ… | Sahih Muslim 482 |
 | 34 | `audio/hadith/34-modesty-haya-is-a-branch-of-faith.mp3` | Modesty (Haya) is a branch of faith | الْحَيَاءُ شُعْبَةٌ مِنَ الْإِيمَانِ | Sahih Bukhari 9 · Muslim 35 |
 | 35 | `audio/hadith/35-the-best-of-people-are-those-who-are-most.mp3` | The best of people are those who are most beneficial to people | خَيْرُ النَّاسِ أَنْفَعُهُمْ لِلنَّاسِ | Al-Mu'jam al-Awsat 5787 |
-| 36 | `audio/hadith/36-say-i-believe-in-allah.mp3` | Say: I believe in Allah | قُلْ آمَنْتُ بِاللَّهِ ثُمَّ اسْتَقِمْ | Sahih Muslim 38 |
-| 37 | `audio/hadith/37-whoever-fasts-ramadan-out-of-faith-and-see.mp3` | Whoever fasts Ramadan out of faith and seeking reward | مَنْ صَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُف… | Sahih Bukhari 38 · Muslim 760 |
+| 36 | `audio/hadith/36-say-i-believe-in-allah-and-then-remain.mp3` | Say: I believe in Allah, and then remain steadfast | قُلْ آمَنْتُ بِاللَّهِ ثُمَّ اسْتَقِمْ | Sahih Muslim 38 |
+| 37 | `audio/hadith/37-whoever-fasts-ramadan-out-of-faith-and.mp3` | Whoever fasts Ramadan out of faith and seeking reward, his previous sins | مَنْ صَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُف… | Sahih Bukhari 38 · Muslim 760 |
 | 38 | `audio/hadith/38-whoever-believes-in-allah-and-the-last-day.mp3` | Whoever believes in Allah and the Last Day should speak good or remain s | مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِ… | Sahih Bukhari 6018 · Muslim 47 |
-| 39 | `audio/hadith/39-no-muslim-plants-a-tree-or-sows-a-seed-fro.mp3` | No Muslim plants a tree or sows a seed from which a bird | مَا مِنْ مُسْلِمٍ يَغْرِسُ غَرْسًا أَوْ يَزْرَعُ… | Sahih Bukhari 2320 · Muslim 1553 |
-| 40 | `audio/hadith/40-indeed.mp3` | Indeed | إِنَّ لِلَّهِ مَلَائِكَةً سَيَّاحِينَ فِي الْأَر… | Sunan an-Nasa'i 1282 |
+| 39 | `audio/hadith/39-no-muslim-plants-a-tree-or-sows-a-seed-from.mp3` | No Muslim plants a tree or sows a seed from which a bird, human, or anim | مَا مِنْ مُسْلِمٍ يَغْرِسُ غَرْسًا أَوْ يَزْرَعُ… | Sahih Bukhari 2320 · Muslim 1553 |
+| 40 | `audio/hadith/40-indeed-allah-has-angels-who-travel-throughout.mp3` | Indeed, Allah has angels who travel throughout the earth conveying to me | إِنَّ لِلَّهِ مَلَائِكَةً سَيَّاحِينَ فِي الْأَر… | Sunan an-Nasa'i 1282 |
 | 41 | `audio/hadith/41-a-man-asked-the-messenger-of-allah-who-is.mp3` | A man asked the Messenger of Allah ﷺ: "Who is most deserving of my good  | جَاءَ رَجُلٌ إِلَى رَسُولِ اللَّهِ ﷺ فَقَالَ: مَ… | Sahih Bukhari 5971 · Muslim 2548 |
-| 42 | `audio/hadith/42-the-pleasure-of-the-lord-lies-in-the-pleas.mp3` | The pleasure of the Lord lies in the pleasure of the parent | رِضَا الرَّبِّ فِي رِضَا الْوَالِدِ، وَسَخَطُ ال… | Jami' at-Tirmidhi 1899 |
-| 43 | `audio/hadith/43-whoever-wishes-for-his-provision-to-be-exp.mp3` | Whoever wishes for his provision to be expanded and his lifespan blessed | مَنْ أَحَبَّ أَنْ يُبْسَطَ لَهُ فِي رِزْقِهِ، وَ… | Sahih Bukhari 5986 · Muslim 2557 |
-| 44 | `audio/hadith/44-islam-is-built-upon-five-pillars-testifyin.mp3` | Islam is built upon five pillars: testifying that none has the right to  | بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ … | Sahih Bukhari 8 · Muslim 16 |
-| 45 | `audio/hadith/45-the-religion-is-sincerity-and-sincere-well.mp3` | The religion is sincerity and sincere well-wishing—to Allah | الدِّينُ النَّصِيحَةُ، قُلْنَا: لِمَنْ؟ قَالَ: ل… | Sahih Muslim 55 |
-| 46 | `audio/hadith/46-truly.mp3` | Truly | أَلَا وَإِنَّ فِي الْجَسَدِ مُضْغَةً، إِذَا صَلَ… | Sahih Bukhari 52 · Muslim 1599 |
-| 47 | `audio/hadith/47-be-mindful-of-allah-and-he-will-protect-yo.mp3` | Be mindful of Allah and He will protect you | احْفَظِ اللَّهَ يَحْفَظْكَ، احْفَظِ اللَّهَ تَجِ… | Jami' at-Tirmidhi 2516 |
-| 48 | `audio/hadith/48-by-allah.mp3` | By Allah | وَاللَّهِ إِنِّي لَأَسْتَغْفِرُ اللَّهَ وَأَتُوب… | Sahih Bukhari 6307 |
-| 49 | `audio/hadith/49-every-child-of-adam-makes-mistakes.mp3` | Every child of Adam makes mistakes | كُلُّ ابْنِ آدَمَ خَطَّاءٌ، وَخَيْرُ الْخَطَّائِ… | Jami' at-Tirmidhi 2499 · Ibn Majah 4251 |
-| 50 | `audio/hadith/50-indeed.mp3` | Indeed | إِنَّ اللَّهَ عَزَّ وَجَلَّ يَبْسُطُ يَدَهُ بِال… | Sahih Muslim 2759 |
-| 51 | `audio/hadith/51-hadith-qudsi-i-am-as-my-servant-thinks-of.mp3` | (Hadith Qudsi) I am as My servant thinks of Me | أَنَا عِنْدَ ظَنِّ عَبْدِي بِي، وَأَنَا مَعَهُ إ… | Sahih Bukhari 7405 · Muslim 2675 |
-| 52 | `audio/hadith/52-the-five-daily-prayers.mp3` | The five daily prayers | الصَّلَوَاتُ الْخَمْسُ، وَالْجُمُعَةُ إِلَى الْج… | Sahih Muslim 233 |
-| 53 | `audio/hadith/53-recite-the-quran.mp3` | Recite the Quran | اقْرَءُوا الْقُرْآنَ فَإِنَّهُ يَأْتِي يَوْمَ ال… | Sahih Muslim 804 |
-| 54 | `audio/hadith/54-when-a-person-dies.mp3` | When a person dies | إِذَا مَاتَ الإِنْسَانُ انْقَطَعَ عَمَلُهُ إِلَّ… | Sahih Muslim 1631 |
-| 55 | `audio/hadith/55-adhere-to-truthfulness.mp3` | Adhere to truthfulness | عَلَيْكُمْ بِالصِّدْقِ، فَإِنَّ الصِّدْقَ يَهْدِ… | Sahih Bukhari 6094 · Muslim 2607 |
-| 56 | `audio/hadith/56-nothing-will-be-heavier-on-the-believers-s.mp3` | Nothing will be heavier on the believer's Scale on the Day of Resurrecti | مَا شَيْءٌ أَثْقَلُ فِي مِيزَانِ الْمُؤْمِنِ يَو… | Jami' at-Tirmidhi 2002 |
-| 57 | `audio/hadith/57-indeed.mp3` | Indeed | إِنَّ الرِّفْقَ لَا يَكُونُ فِي شَيْءٍ إِلَّا زَ… | Sahih Muslim 2594 |
-| 58 | `audio/hadith/58-the-parable-of-the-believers-in-their-mutu.mp3` | The parable of the believers in their mutual affection | مَثَلُ الْمُؤْمِنِينَ فِي تَوَادِّهِمْ وَتَرَاحُ… | Sahih Bukhari 6011 · Muslim 2586 |
-| 59 | `audio/hadith/59-i-and-the-one-who-cares-for-an-orphan-will.mp3` | I and the one who cares for an orphan will be together in Paradise like  | أَنَا وَكَافِلُ الْيَتِيمِ فِي الْجَنَّةِ هَكَذَ… | Sahih Bukhari 5304 |
-| 60 | `audio/hadith/60-there-should-be-neither-harming-nor-recipr.mp3` | There should be neither harming nor reciprocating harm | لَا ضَرَرَ وَلَا ضِرَارَ | Sunan Ibn Majah 2340 · Muwatta Malik |
-| 61 | `audio/hadith/61-convey-from-me.mp3` | Convey from me | بَلِّغُوا عَنِّي وَلَوْ آيَةً | Sahih Bukhari 3461 |
-| 62 | `audio/hadith/62-true-richness-is-not-having-many-possessio.mp3` | True richness is not having many possessions | لَيْسَ الْغِنَى عَنْ كَثْرَةِ الْعَرَضِ، وَلَكِن… | Sahih Bukhari 6446 · Muslim 1051 |
-| 63 | `audio/hadith/63-every-single-one-of-you-is-a-shepherd.mp3` | Every single one of you is a shepherd | كُلُّكُمْ رَاعٍ وَكُلُّكُمْ مَسْئُولٌ عَنْ رَعِي… | Sahih Bukhari 893 · Muslim 1829 |
+| 42 | `audio/hadith/42-the-pleasure-of-the-lord-lies-in-the-pleasure.mp3` | The pleasure of the Lord lies in the pleasure of the parent, and the dis | رِضَا الرَّبِّ فِي رِضَا الْوَالِدِ، وَسَخَطُ ال… | Jami' at-Tirmidhi 1899 |
+| 43 | `audio/hadith/43-whoever-wishes-for-his-provision-to-be.mp3` | Whoever wishes for his provision to be expanded and his lifespan blessed | مَنْ أَحَبَّ أَنْ يُبْسَطَ لَهُ فِي رِزْقِهِ، وَ… | Sahih Bukhari 5986 · Muslim 2557 |
+| 44 | `audio/hadith/44-islam-is-built-upon-five-pillars-testifying.mp3` | Islam is built upon five pillars: testifying that none has the right to  | بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ … | Sahih Bukhari 8 · Muslim 16 |
+| 45 | `audio/hadith/45-the-religion-is-sincerity-and-sincere-well.mp3` | The religion is sincerity and sincere well-wishing—to Allah, His Book, H | الدِّينُ النَّصِيحَةُ، قُلْنَا: لِمَنْ؟ قَالَ: ل… | Sahih Muslim 55 |
+| 46 | `audio/hadith/46-truly-in-the-body-there-is-a-morsel-of-flesh.mp3` | Truly, in the body there is a morsel of flesh | أَلَا وَإِنَّ فِي الْجَسَدِ مُضْغَةً، إِذَا صَلَ… | Sahih Bukhari 52 · Muslim 1599 |
+| 47 | `audio/hadith/47-be-mindful-of-allah-and-he-will-protect-you.mp3` | Be mindful of Allah and He will protect you | احْفَظِ اللَّهَ يَحْفَظْكَ، احْفَظِ اللَّهَ تَجِ… | Jami' at-Tirmidhi 2516 |
+| 48 | `audio/hadith/48-by-allah-i-seek-allahs-forgiveness-and-turn.mp3` | By Allah, I seek Allah's forgiveness and turn to Him in repentance more  | وَاللَّهِ إِنِّي لَأَسْتَغْفِرُ اللَّهَ وَأَتُوب… | Sahih Bukhari 6307 |
+| 49 | `audio/hadith/49-every-child-of-adam-makes-mistakes-and-the.mp3` | Every child of Adam makes mistakes, and the best of those who err are th | كُلُّ ابْنِ آدَمَ خَطَّاءٌ، وَخَيْرُ الْخَطَّائِ… | Jami' at-Tirmidhi 2499 · Ibn Majah 4251 |
+| 50 | `audio/hadith/50-indeed-allah-extends-his-mercy-by-night-so.mp3` | Indeed, Allah extends His mercy by night so the sinner of the day may re | إِنَّ اللَّهَ عَزَّ وَجَلَّ يَبْسُطُ يَدَهُ بِال… | Sahih Muslim 2759 |
+| 51 | `audio/hadith/51-hadith-qudsi-i-am-as-my-servant-thinks-of-me.mp3` | (Hadith Qudsi) I am as My servant thinks of Me, and I am with him whenev | أَنَا عِنْدَ ظَنِّ عَبْدِي بِي، وَأَنَا مَعَهُ إ… | Sahih Bukhari 7405 · Muslim 2675 |
+| 52 | `audio/hadith/52-the-five-daily-prayers-from-one-friday-to-the.mp3` | The five daily prayers, from one Friday to the next, and from one Ramada | الصَّلَوَاتُ الْخَمْسُ، وَالْجُمُعَةُ إِلَى الْج… | Sahih Muslim 233 |
+| 53 | `audio/hadith/53-recite-the-quran-for-on-the-day-of.mp3` | Recite the Quran, for on the Day of Resurrection it will come as an inte | اقْرَءُوا الْقُرْآنَ فَإِنَّهُ يَأْتِي يَوْمَ ال… | Sahih Muslim 804 |
+| 54 | `audio/hadith/54-when-a-person-dies-their-deeds-end-except-for.mp3` | When a person dies, their deeds end except for three: ongoing charity (S | إِذَا مَاتَ الإِنْسَانُ انْقَطَعَ عَمَلُهُ إِلَّ… | Sahih Muslim 1631 |
+| 55 | `audio/hadith/55-adhere-to-truthfulness-for-truthfulness-leads.mp3` | Adhere to truthfulness, for truthfulness leads to righteousness, and rig | عَلَيْكُمْ بِالصِّدْقِ، فَإِنَّ الصِّدْقَ يَهْدِ… | Sahih Bukhari 6094 · Muslim 2607 |
+| 56 | `audio/hadith/56-nothing-will-be-heavier-on-the-believers.mp3` | Nothing will be heavier on the believer's Scale on the Day of Resurrecti | مَا شَيْءٌ أَثْقَلُ فِي مِيزَانِ الْمُؤْمِنِ يَو… | Jami' at-Tirmidhi 2002 |
+| 57 | `audio/hadith/57-indeed-gentleness-is-not-found-in-anything.mp3` | Indeed, gentleness is not found in anything except that it adorns it, an | إِنَّ الرِّفْقَ لَا يَكُونُ فِي شَيْءٍ إِلَّا زَ… | Sahih Muslim 2594 |
+| 58 | `audio/hadith/58-the-parable-of-the-believers-in-their-mutual.mp3` | The parable of the believers in their mutual affection, mercy, and compa | مَثَلُ الْمُؤْمِنِينَ فِي تَوَادِّهِمْ وَتَرَاحُ… | Sahih Bukhari 6011 · Muslim 2586 |
+| 59 | `audio/hadith/59-i-and-the-one-who-cares-for-an-orphan-will-be.mp3` | I and the one who cares for an orphan will be together in Paradise like  | أَنَا وَكَافِلُ الْيَتِيمِ فِي الْجَنَّةِ هَكَذَ… | Sahih Bukhari 5304 |
+| 60 | `audio/hadith/60-there-should-be-neither-harming-nor.mp3` | There should be neither harming nor reciprocating harm | لَا ضَرَرَ وَلَا ضِرَارَ | Sunan Ibn Majah 2340 · Muwatta Malik |
+| 61 | `audio/hadith/61-convey-from-me-even-if-it-is-just-a-single.mp3` | Convey from me, even if it is just a single verse | بَلِّغُوا عَنِّي وَلَوْ آيَةً | Sahih Bukhari 3461 |
+| 62 | `audio/hadith/62-true-richness-is-not-having-many-possessions.mp3` | True richness is not having many possessions, but true richness is conte | لَيْسَ الْغِنَى عَنْ كَثْرَةِ الْعَرَضِ، وَلَكِن… | Sahih Bukhari 6446 · Muslim 1051 |
+| 63 | `audio/hadith/63-every-single-one-of-you-is-a-shepherd-and.mp3` | Every single one of you is a shepherd, and every single one of you is re | كُلُّكُمْ رَاعٍ وَكُلُّكُمْ مَسْئُولٌ عَنْ رَعِي… | Sahih Bukhari 893 · Muslim 1829 |
 | 64 | `audio/hadith/64-whoever-says-subhanallahi-wa-bihamdihi-one.mp3` | Whoever says "SubhanAllahi wa bihamdihi" one hundred times in a day will | مَنْ قَالَ سُبْحَانَ اللَّهِ وَبِحَمْدِهِ فِي يَ… | Sahih Bukhari 6405 · Muslim 2691 |
-| 65 | `audio/hadith/65-ubayy-ibn-kab-ra-asked-shall-i-devote-all.mp3` | Ubayy ibn Ka'b (RA) asked: "Shall I devote all of my supplication time t | قَالَ أُبَيٌّ: أَجْعَلُ لَكَ صَلَاتِي كُلَّهَا؟ … | Jami' at-Tirmidhi 2457 |
+| 65 | `audio/hadith/65-ubayy-ibn-kab-ra-asked-shall-i-devote-all-of.mp3` | Ubayy ibn Ka'b (RA) asked: "Shall I devote all of my supplication time t | قَالَ أُبَيٌّ: أَجْعَلُ لَكَ صَلَاتِي كُلَّهَا؟ … | Jami' at-Tirmidhi 2457 |
 
 </details>
 
