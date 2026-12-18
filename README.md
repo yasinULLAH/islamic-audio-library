@@ -1851,3 +1851,19 @@ Since all audio files are generated via automated Python scripts, errors, mis-au
 This repository is dedicated to the **Public Domain under CC0 1.0 Universal** (see [LICENSE](LICENSE)). **There is no copyright and no restrictions whatsoever** — anyone and everyone is completely free to copy, modify, bundle, sell, redistribute, train AI/chatbots on, or use these files for **any kind of personal, educational, non-profit, or commercial purpose**, with **no attribution or permission required**.
 
 *May Allah ﷻ accept this humble effort on behalf of Yasin Ullah (and everyone who uses, shares, or improves it) with complete 'afiyah (well-being, ease, and acceptance) in this world and the Hereafter. Ameen.*
+
+---
+
+## 🤲 Dua for Acceptance | دعائے قبولیت
+
+> **وَإِذْ يَرْفَعُ إِبْرَاهِيمُ الْقَوَاعِدَ مِنَ الْبَيْتِ وَإِسْمَاعِيلُ رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ**
+>
+> *"Wa idh yarfa'u Ibrāhīmu al-qawā'ida mina al-bayti wa Ismā'īl, Rabbana taqabbal minnā innaka anta as-Samī'u al-'Alīm."*
+>
+> **Translation:** "And [mention] when Ibrāhīm was raising the foundations of the House and Ismā'īl, [saying], 'Our Lord, accept [this] from us. Indeed, You are the Hearing, the Knowing.'" — **Surah Al-Baqarah 2:127**
+
+**Urdu:** اے اللہ! ہماری اس محنت اور خدمت کو ہم سے قبول فرما، بے شک تو خوب سننے والا اور خوب جاننے والا ہے۔ یا اللہ! اس پروجیکٹ کو ہمارے لیے ذخیرۂ آخرت بنا اور ہماری اس کاوش کو قبولِ عام و تام سے نواز۔ آمین ثم آمین یا رب العالمین۔
+
+**Dua:** *Allāhumma taqabbal minnā hādhihi al-khidmah, wa-j'alhā dhukhran lanā wa 'ilman nāfi'an wa ṣadaqatan jāriyatan, bi-qabūlin 'āmm tāmm, innaka anta as-Samī'u al-'Alīm. Āmīn.*
+
+> *"Our Lord, accept this from us. Indeed, You are the Hearing, the Knowing."* — **Surah Al-Baqarah 2:127**
