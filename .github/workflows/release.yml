@@ -1,8 +1,6 @@
 name: Release
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
     inputs:
       bump:
@@ -10,7 +8,6 @@ on:
         type: choice
         options: [patch, minor, major]
         default: patch
-
 permissions:
   contents: write
 
